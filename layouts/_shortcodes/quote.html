@@ -1,0 +1,52 @@
+{{- /*
+Quotation in its original language with a translation and an attribution.
+
+  {{< quote cite="SUZUKI Yū, *Gamest #117*, p.132" >}}
+  原文をここに。
+  ---
+  The translation goes here.
+  {{< /quote >}}
+
+A line holding only --- splits the original from the translation; leave it out
+for a quote with no translation. Each line of either part is its own paragraph,
+so blank lines between paragraphs are optional. A line holding only ... (or …)
+marks an elision. cite is Markdown and is optional.
+
+lang is the original's language tag (default "ja"), so the browser picks a CJK
+font and line-breaking rules for it; tlang is the translation's (default "en").
+
+**bold** is rewritten to <strong> before Markdown sees it: CommonMark will not
+close emphasis on a run like 「。**何」 (punctuation, then a letter with no space),
+which is the normal case in Japanese.
+*/ -}}
+{{- $lang := .Get "lang" | default "ja" -}}
+{{- $tlang := .Get "tlang" | default "en" -}}
+{{- $cite := .Get "cite" | default "" -}}
+{{- $parts := split (trim .Inner "\n") "\n---\n" -}}
+{{- $page := .Page -}}
+{{- define "_partials/quote-part.html" -}}
+	{{- $out := slice -}}
+	{{- range split (trim . "\n") "\n" -}}
+		{{- $line := trim . " \t\r" -}}
+		{{- if eq $line "" -}}
+		{{- else if in (slice "..." "…" "……") $line -}}
+			{{- $out = $out | append "<p class=\"quote-elide\">…</p>" -}}
+		{{- else -}}
+			{{- $out = $out | append (replaceRE `\*\*(.+?)\*\*` "<strong>$1</strong>" $line) -}}
+		{{- end -}}
+	{{- end -}}
+	{{- return delimit $out "\n\n" -}}
+{{- end -}}
+<blockquote class="quote">
+	<div class="quote-orig" lang="{{ $lang }}">
+		{{- $page.RenderString (dict "display" "block") (partial "quote-part.html" (index $parts 0)) -}}
+	</div>
+	{{- if gt (len $parts) 1 }}
+	<div class="quote-trans" lang="{{ $tlang }}">
+		{{- $page.RenderString (dict "display" "block") (partial "quote-part.html" (index $parts 1)) -}}
+	</div>
+	{{- end }}
+	{{- with $cite }}
+	<footer class="quote-cite"><cite>{{ $page.RenderString . }}</cite></footer>
+	{{- end }}
+</blockquote>
