@@ -20,7 +20,6 @@ Looking in to the game's data felt like treading on holy ground, but what we fou
 
 <!--more-->
 
-
 ## Supplemental Sources
 
 Virtua Fighter - The Beginning - a fan disc full of rare materials, many of which are from the internal VF team.
@@ -174,9 +173,13 @@ The two characts on the screen are the lovingly named Blue Fighter and Red Fight
 
 ![](img/vf_blue_maniax.jpg)
 
-This comes from the *VF Maniax* book, indicating it's the first test model at about 100 polygons. *The Beginning* also has the same image, though it has a hand written note at the bottom further indicating it is for the IRIS (likely the IRIS Indigo that Ishii had been working on, or at least the same model).
+This comes from the *VF Maniax* book, indicating it's the first test model at about 100 polygons. *The Beginning* also has the same image, though it has a hand written note at the bottom further indicating it is for the IRIS (likely referring to the Indigo IRIS - Ishii does not specify which model of Indigo the team was working with but given the timeframe, an IRIS is probable).
 
 Now that a solid foundation for the animnation was in place, it was time to turn to the actual gameplay.
+
+[TODO Kataoka interview where he says he played it]
+
+Silicon Graphics machines of 1992 came with IRIS GL, SGI's own real-time 3D library and the forerunner of OpenGL. A program redrew the whole scene every frame into a double-buffered window, with a z-buffer for hidden surfaces. Lighting and the joint hierarchy were handled by built-in matrix calls, so a pair of 100-polygon box fighters was a trivial load. The same library had a device layer that could poll whether any key was held at that instant (getbutton), which is all a fighting game needs. Two players could share the keyboard and each keypress could start one of the motions authored in Softimage. A handful of hand-coded punch/kick/throw clips, like the "about two of each" Kataoka remembers, fits exactly that shape of program.
 
 ## Motion and Collision
 
@@ -228,7 +231,8 @@ To that end, the characters were originally little more than "skins" to identify
 
 > 場する8人、本当は性格づけする予定はなかったんです。それほど感情移入させなくてもいいと。プレイして爽快感が味わえるくらいまでのものだったんですよね。
 >...
->アキラになって闘うのではなくて、サラになって闘えるというものではなくて、自分がパワーアップするんですよね。キャラクターはすごく単純な動きしかないんですよ。個性がないといわれるとそれまでなんだけど、ところがもしウチの開発の誰かがやる。そのやっているところは見せない。でも画面を見るだけで誰がやっているのかというのがわかっちゃうんです。これはウチの開発のアイツだってね。**プレイしている本人がそのまま強くなった形で現れるゲームだったんですよ。**これって面白いなって飛びつきましたね。でもこういうのって宣伝の仕方が難しかったり、わかってもらうにはやってもらうしかなくて。成立させるのが非常に難しかったんですよ。当初はそんな感じでいこうと思っていたんです。
+>アキラになって闘うのではなくて、サラになって闘えるというものではなくて、自分がパワーアップするんですよね。キャラクターはすごく単純な動きしかないんですよ。個性がないといわれるとそれまでなんだけど、ところがもしウチの開発の誰かがやる。そのやっているところは見せない。でも画面を見るだけで誰がやっているのかというのがわかっちゃうんです。これはウチの開発のアイツだってね。
+>**プレイしている本人がそのまま強くなった形で現れるゲームだったんですよ。**これって面白いなって飛びつきましたね。でもこういうのって宣伝の仕方が難しかったり、わかってもらうにはやってもらうしかなくて。成立させるのが非常に難しかったんですよ。当初はそんな感じでいこうと思っていたんです。
 >...
 >本来僕がやりたかったものをいうと、**今のバーチャファイターは、「2」であって「1」はプレイヤーがそのまま出るタイプにしようと思っていたんです。**
 >
@@ -246,22 +250,38 @@ Between Ishii's goal of a real-world martial arts competition and Suzuki's visio
 
 ## June 1993 Build
 
-After the Christmas Eve 1992 initial version, the next hard date we have is a build date June 10th, 1993.
+Once again, *The Beginning* provides us with some extremely valuable, if low resolution, information about this otherwise nebulous middle period of the game's development.
 
 https://www.youtube.com/watch?v=LKkgXf5EMSE
 
-Unsurprisingly, this also comes from the *The Beginning* disc, which accounts for the abysmally low resolution. Nonetheless, it provides a fascinating look at the game at about halfway through its development.
+The caption for the video dates it as June 10th, 1993, which is our first hard date after the initial Christmas Eve 1992 demo. This date is also backed up by the December 1995 issue of Sega Saturn Magazine, which published a short retrospective on the first game with coverage of this version.
 
-The most noticeable difference is the roster. Practically none of the characters here are recognizable, with the exceptions of an earlier version of Kage and a near final version of Lau. See the "Prototype Roster" section below for a close look at the characters.
+*The Beginning* does not explicitly say so, but this is likely the "50% VERSION" that was available for Sega employees to play test, given the time frame.
 
-The other key difference is that the backgrounds are fully rendered 3D, which necessitated a lower polygon count on the characters themselves. There is a desert stage and an oceanside stage. The ring outline appears identical to the later "early Saturn version test," which means it is likely the same as the one from the Christmas Eve version.
+![The play card from the Sega internal playtest. We can see that all characters had the same Back Breaker and Shoulder Throw move at this point. (from *The Beginning*)](img/vf_internal_test_playcard.png)
 
+The most noticeable difference is the roster. Practically none of the characters here are recognizable, with the exceptions of an earlier version of Kage and a near final version of Lau. See the "Character Evolution" section below for a close look at the characters.
 
-WIN= / =WIN text present, still in final @ fd2e0a
+The other key difference is that the backgrounds are fully rendered 3D, which necessitated a lower polygon count on the characters themselves. There is a desert stage and an oceanside stage. The ring outline appears identical to the later "early Saturn version test," which means it is likely the same as the one from the Christmas Eve version (see the "Be Born" prototype footage below for more detail about the ring).
 
+Listen closely at the 0:24 mark: Red Fighter launches into the air with a kick and a distinct tiger roar sound effect. The final game still uses this concept of sound effects to embellish strong moves/combos, but they are now more subtle (Lau's PPPK string plays the "jet" sound on the final hit, for example).
 
+(The roar was removed from the fighting, but it still exists in the sound test as "tigar" and is used as a sample at the very start of the "music5" track.)
 
-![The play card from the Sega internal exmployee test. We can see that all characters had the same Back Breaker and Shoulder Throw move at this point. (from *The Beginning*)](img/vf_internal_test_playcard.png)
+### Player Names?
+
+Eagle-eyed viewers may have noticed that underneath the health bars, there appears to be two lines of text, not just a single character name as we see in the later versions. Moreover, while the upper line never seems to change, the lower line does. It seems to have periods in it and it doesn't seem to match any of the names we know of from this period.
+
+We do have one *relatively* clear shot of this version of the game, and that is one of the planning documents from *The Beginning*:
+
+![](img/vf_devdoc_tournament_ingame.png)
+
+Some of the letters are at least visible now. Of the two lines of text below the health bars, the upper line reads BLUE for both sides, with possibly quote marks on either side. This is very likely referencing Blue fighter. The fact that this is the same on both sides despite Lau clearly appearing on the Player 1 side, and that this also seems to be unchanging in the video footage, indicates to me that proper character names were not implemented and that "BLUE" was always present there.
+
+The second line is more interesting. It's still a bit blurry, but the P1 side reads TSUKAI and the P2 side reads D.K. (The only reason we're sure of these spellings is due to a screenshot of the League Mode that we'll discuss later, where these same names are used - they're likely staff nicknames.)
+
+What can we make of this? Well, between the "nicknames" here and in the League Mode shot, it seems pretty likely that there was a name entry function at one point. It is also likely that the June 1993 version footage that we have is from a tournament. This assumption is based on the idea that entering a name for a simple two player versus game would be time consuming - but it makes sense for a long-running tournament where a participant may play multiple times. The text that appears below the nickname after a K.O. in the footage, then, may be the "next up" player. Moreoer
+
 
 ## Location Test
 
@@ -273,6 +293,7 @@ The public first got to play the game on August 1, 1993 when it opened for its l
 
 ![](img/vf_loctest_rule_card.jpg)
 
+Unfortunately, we do not have any screenshots or video that are confirmed to be from this exact version. It is likely very similar to the AM Show version we'll discuss next, but with nearly a month gap between the two, there are likely to be at least some minor changes.
 
 
 ## 1993 AM Show
@@ -335,30 +356,60 @@ The trade show took place in the last week of August; Virtua Fighter was set to 
 
 # A Constantly Shifting Roster
 
-
-
-In fact, the roster of characters in the game is a bit of a roller coaster, with characters added, removed, renamed all throughout the development cycle.
+The collection of characters in the game is a bit of a roller coaster, with characters added, removed, renamed all throughout the development cycle.
 
 Some characters remained pretty much unchanged through the whole development saga - Pai, Wolf, Sarah and Jacky in particular didn't have much variance, but everyone else sure did.
 
 ## Early Designs
 
+I highly recommend those who are interested in the earliest sketches and designs of the characters to check out the [VF5 30th Anniversary Edition](https://store.steampowered.com/app/3112260/_Virtua_Fighter_5_REVO_World_Stage/) which has bonus content including a PDF with all sorts of pre-production and plannig materials.
+
 
 ## Prototype Roster
 
-Red and Blue
+The first 3D models were Red Fighter and Blue Fighter, appearing on screen on Christmas Eve 1992, as we talked about earlier. Those two models were superseded by newer versions of themselves as well as some new characters.
 
-Anego, Aniki
+### Red and Blue
+
+### Anego 
+
+
+Aniki
 
 Lau, G.I.
 
-## Late Cut Characters
+## Character Evolution
 
-Kenji and Yamato
+There are many images of early 3D character models, but they are often presented with questionable and even contradictory notes about how they were used and when they appeared in the development timeline. Here we will attempt to 
 
-![](img/vf_botsu_yamato.png)
+### Internal Playtest
 
-![](img/vf_botsu_kenji.png)
+The two earliest charcaters were Red and Blue, first appearing in that December 1992 milestone. As we discussed above, we have an image what is probably the Blue Fighter on the screen, but not Red.
+
+![](img/vf_red_model2.jpg)
+
+![](img/vf_blue_model2_01.jpg)
+![](img/vf_blue_model2_02.jpg)
+![](img/vf_blue_model2_03.jpg)
+
+Blue and Red were given a refresh and appeared in the internal Sega play test. At this point in development, we have a high resolution image of Red, but not of blue
+
+Aniki / Jackie
+
+![](img/vf_proto_roster.jpg)
+
+Though their overall archetypes were decided early on, several final characters had name changes throughout development.
+
+The ninja character, for example, initially had the name Hattori, before becoming Yagyu up through the location test, then finally settling on Kage-maru. 
+
+Jacky had a minor change, as his name originally had the alternate spelling of Jackie.
+
+Sara arguably had a name change from Anego, though my take on this is that A) Anego was always a placeholder name and B) the design changed drastically enough that it may as well be a different character.
+
+All of those changes had been decided well in advance. For a couple characters, though, changes were being made up to the last minute.
+
+
+
 
 
 
@@ -368,13 +419,9 @@ Probably the most well-known of Virtua Fighter's cut content is several addition
 
 ### Majido
 
-<video width="90%" controls  >
-  <source src="video/vf_botsu_majido_set1.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_majido_set1.mp4" loop >}}
 
-<video width="90%" controls loop>
-  <source src="video/vf_botsu_majido_set2.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_majido_set1.mp4" loop >}}
 
 Majido very nearly made it into the final game. He was present in the Ikebukuro location test as well as the AM Show demo later that month, but apparently was the least chosen character, thus putting him on the chopping block when the last-minute character "redesign" occurred.
 
@@ -388,13 +435,9 @@ He retains a profile card, name labels, and a voice set which go unused in the f
 
 ### Jeffery
 
-<video width="90%" controls  >
-  <source src="video/vf_botsu_willie_set1.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_jeffery_set1.mp4" loop >}}
 
-<video width="90%" controls loop>
-  <source src="video/vf_botsu_willie_set2.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_jeffery_set2.mp4" loop >}}
 
 A US military themed character was considered from at least the mid-point of the game's development, as the design documents from around the time of the game's internal play test show a character called GI - as in G.I., not the Japanese word "gi".
 
@@ -410,25 +453,25 @@ He was eventually given the name Jeffery:
 
 - NAKAJIMA Yasushi, *VF: The Beginning*
 
-The designer he is referring to is [Jeffery Buchanan](https://segaretro.org/Jeffery_Buchanan), who joined AM2 in September 1993. His CV on Linkedin indicates he was in the Marine Corps before joining Sega, matching Nakajima's description. Buchanan was a designer/artist on the team, though he does not give details about what exactly he worked on in Virtua Fighter. 
+The designer he is referring to is [Jeffery Buchanan](https://segaretro.org/Jeffery_Buchanan), who joined AM2 in September 1993. His CV on Linkedin indicates he was in the Marine Corps before joining Sega, matching Nakajima's description. Buchanan was a designer/artist on the team, though he does not give details about what exactly he worked on in Virtua Fighter.
 
-(I reached out to Mr. Buchanan on LinkedId, but have not heard back as of the time of publication. If he responds, I'll be sure to update the article. For no, the "variety of reeasons"  for being cut remain unknown.)
-
-His name went to the Jeffry we know of today, who previously went by the name Willie. Note the difference in spelling: Jeffery with an extra 'e' was the U.S. Marine, while Jeffry is the Australian fisherman in the final game.
+As with the other characters, he has a profile card in the data:
 
 ![](img/vf_profile_buckman.png)
 
-(title card, screenshot)
+It wasn't just his likeness that was copied, it seems: the surnames Buchanan and Buckman are notably similar.
+
+Something doesn't quite add up, however. We see the American soldier archetype character, G.I., in the design documents, likely dating to the first half of 1993 with the internal Sega play test, but Buchanan's resume says he joined Sega in September 1993 (likely in the wake of the AM Show and the rush to "fix up" the game), long after the characters had been fleshed out from their early forms as Anego (Sarah), Hattori (Kage), and so on. Nakajima says they decided to "build a body modelled on Jeffery [Buchanan]" but the G.I. character idea had clearly already been around for sometime. Perhaps he means they revived the concept and redesigned him to match Jeffery?
+
+(I reached out to Mr. Buchanan on LinkedIn, but have not heard back as of the time of publication. If he responds, I'll be sure to update the article. For now, the "variety of reasons" for being cut remain unknown.)
+
+His name went to the Jeffry we know of today, who previously went by the name Willie, as we'll see below. Note the difference in spelling: Jeffery with an extra 'e' was the U.S. Marine, while Jeffry is the Australian fisherman in the final game.
 
 ### Takeru
 
-<video width="90%" controls  >
-  <source src="video/vf_botsu_takeru_set1.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_takeru_set1.mp4" loop >}}
 
-<video width="90%" controls loop>
-  <source src="video/vf_botsu_takeru_set2.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_takeru_set2.mp4" loop >}}
 
 ![](img/vf_profile_takeru.png)
 
@@ -438,30 +481,23 @@ Kenji -> Takeshi? -> Takeru?
 
 ### Sub-Bosses
 
-<video width="90%" controls  >
-  <source src="video/vf_botsu_boss_a.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_boss_a.mp4" loop >}}
 
-<video width="90%" controls loop>
-  <source src="video/vf_botsu_boss_b.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_boss_b.mp4" loop >}}
 
-<video width="90%" controls  >
-  <source src="video/vf_botsu_boss_c.mp4" type="video/mp4">
-</video>
+{{< video "video/vf_botsu_boss_c.mp4" loop >}}
 
 
-## Last Minute Character Renames
+## Late Cut Characters
 
-Though their overall archetype was decided early on, several final characters had name changes throughout development.
+Kenji and Yamato
 
-The ninja character, for example, initially had the name Hattori, before becoming Yagyu up through the location test, then finally settling on Kage-maru. 
+![](img/vf_botsu_yamato.png)
 
-Jacky had a minor change, as his name was originally spelled "Jackie."
+![](img/vf_botsu_kenji.png)
 
-Sara arguably had a name change from Anego, though my take on this is that A) Anego was always a placeholder name and B) the design changed drastically enough that it may as well be a different character.
+## Name Stickers 
 
-All of those changes had been decided well in advance. For a couple characters, changes were being made up to the last minute.
 
 The elderly Chinese fighter we know of as Lau was known as Lee for a while, but then almost became Tao in the final game. This is what his profile card graphic looks like in the data:
 
@@ -491,11 +527,11 @@ Akira appeared very late in development, but even he didn't escape the name chan
 
 In this case, however, there is no sticker. There is a whole second profile graphic for Akira with the only change being his last name. This newer profile graphic apppears in the mask ROM, immediately after the older, unused version in the data. So the name change was made before the mask ROM cut was made.
 
-The hardest of hardcore Virtua Fighter fans may notice something else strange about the Lau and Jeffry profiles: the blood types. In the final game, Lau is listed as type B and Jeffry as type A, but we see the opposite in the cards above. Indeed, it wasn't just the names that changed at the last minute:
+The hardest of hardcore Virtua Fighter fans may notice something else strange about the Lau and Jeffry profiles: the blood types are incorrect. In the final game, Lau is listed as type B and Jeffry as type A, but we see the opposite in the cards above. Indeed, it wasn't just the names that changed at the last minute:
 
 ![](img/vf_sticker_blood_a.png)![](img/vf_sticker_blood_ab.png)![](img/vf_sticker_blood_b.png)![](img/vf_sticker_blood_o.png)
 
-As you can see, there are four blood type graphic "stickers" - it wasn't just Lau and Jeffry who had a change, but *most of the characters:*
+As you can see, there are four blood type graphic "stickers." It wasn't just Lau and Jeffry who had a change, but *most of the characters:*
 
 | Character | Old Type | Final Type |
 |---|---|---|
@@ -505,10 +541,14 @@ As you can see, there are four blood type graphic "stickers" - it wasn't just La
 | Kage | AB | B |
 | Sara | B | AB |
 
-In Asia, one's blood type is associated with certain personality traits, similar to star signs in the West. So this was likely re-aligning the characters with more "accurate" blood types. What each type implies is well beyond my area of knowledge.
+In Asia, one's blood type is associated with certain personality traits, similar to star signs in the West. So this was possibly re-aligning the characters with more "accurate" blood types. What each type implies is well beyond my area of knowledge.
 
-Lee -> Tao -> Lau
 
+## The Mystery of Censored Willy
+
+[TODO why are there several images where Willy/Willie/Jeffry's name is blocked or clearly edited?]
+
+Sega Saturn Magazine 1995-10
 
 
 ## Other Last Minute Changes
@@ -529,7 +569,7 @@ As a result of this late change, there are many materials with images featuring 
 
 ## Other Unused Name Graphics
 
-unused ranking name labels - including Dan (???)
+[TODO unused ranking name labels - including Dan (???)]
 
 
 
@@ -547,58 +587,46 @@ Here is the background story and organization chart:
 ![](img/vf_storyline2.jpg)
 
 
-**秘密結社レッドスコーピオンとは**
+>**秘密結社レッドスコーピオンとは**
+>
+>秘密結社レッドスコーピオンは、
+>旧ソ連時代に誕生した悪の組織である。
+>その主たる目的は、世の中を混乱に陥れて、
+>全世界を裏から支配することにある。
+>
+>前首領ソサリエフは、悪の大科学者であり、
+>原子力潜水艦を造ってしまうほどだった。
+>ソサリエフは晩年、改造人間の研究に打ち込んだ。
+>それは、不老不死の体を手に入れるためだったと
+>言われているが、その完成を見ぬまま死去した。
+>噂では、不老不死の人体実験までは行ったが、
+>結局それは不完全であったため、
+>研究の続きは、部下の科学者に託して、
+>自分は冷凍睡眠についたとも言われる。
+>
+>父の跡を継いだコルスコル3兄弟の長男レッカは、
+>改造人間の技術を活かして、世界最強の戦闘兵士を
+>造りだし、世界各地の戦場に送り込んでいた。
+>そのためには強靭な肉体を持つ人間が必要であり、
+>その人間を見つけ出すために、裏から手を引いて、
+>世界格闘トーナメントを開いている。
 
-秘密結社レッドスコーピオンは、
-旧ソ連時代に誕生した悪の組織である。
-その主たる目的は、世の中を混乱に陥れて、
-全世界を裏から支配することにある。
 
-前首領ソサリエフは、悪の大科学者であり、
-原子力潜水艦を造ってしまうほどだった。
-ソサリエフは晩年、改造人間の研究に打ち込んだ。
-それは、不老不死の体を手に入れるためだったと
-言われているが、その完成を見ぬまま死去した。
-噂では、不老不死の人体実験までは行ったが、
-結局それは不完全であったため、
-研究の続きは、部下の科学者に託して、
-自分は冷凍睡眠についたとも言われる。
-
-父の跡を継いだコルスコル3兄弟の長男レッカは、
-改造人間の技術を活かして、世界最強の戦闘兵士を
-造りだし、世界各地の戦場に送り込んでいた。
-そのためには強靭な肉体を持つ人間が必要であり、
-その人間を見つけ出すために、裏から手を引いて、
-世界格闘トーナメントを開いている。
-
-**What Is the Secret Society "Red Scorpion"?**
-
-The secret society Red Scorpion is an evil organisation born in the days of the former Soviet
-Union. Its chief aim is to plunge the world into chaos and rule the whole world from the
-shadows.
-
-The former leader, Sosariev, was an evil master scientist — so much so that he went as far as
-building a nuclear submarine. In his later years Sosariev threw himself into research on
-cyborgs. It is said this was to obtain an ageless, undying body, but he died without seeing it
-completed. Rumor has it that he got as far as human experiments in agelessness and immortality,
-but because the result was ultimately incomplete, he entrusted the rest of the research to the
-scientists under him and put himself into cryogenic sleep.
-
-Rekka, eldest of the three Korscol brothers, who succeeded his father, has been using the cyborg
-technology to create the world's strongest combat soldiers and send them to battlefields around
-the world. That requires people with tough, powerful bodies, and to find them he pulls the strings
-from behind the scenes and holds the World Fighting Tournament.
+>**What Is the Secret Society "Red Scorpion"?**
+>
+>The secret society Red Scorpion is an evil organisation born in the days of the former Soviet Union. Its chief aim is to plunge the world into chaos and rule the whole world from the shadows.
+>
+>The former leader, Sosariev, was an evil master scientist — so much so that he went as far as building a nuclear submarine. In his later years Sosariev threw himself into research on cyborgs. It is said this was to obtain an ageless, undying body, but he died without seeing it completed. Rumor has it that he got as far as human experiments in agelessness and immortality, but because the result was ultimately incomplete, he entrusted the rest of the research to the scientists under him and put himself into cryogenic sleep.
+>
+>Rekka, eldest of the three Korscol brothers, who succeeded his father, has been using the cyborg technology to create the world's strongest combat soldiers and send them to battlefields around the world. That requires people with tough, powerful bodies, and to find them he pulls the strings from behind the scenes and holds the World Fighting Tournament.
 
 ![](img/vf_storyline1.jpg)
 
 ![](img/vf_storyline1_en.jpg)
 
-Note that the Russian names are just a guess. We only have the katakana to work from (KORUSUKORU, SOSERIEFU, REKKA, SUKOA, ION) so their proper spellings and pronunciations are uncertain.
+Note that the Russian names are just a guess. We only have the katakana to work from (KORUSUKORU, SOSERIEFU, REKKA, SUKOA, ION) so their proper spellings and native pronunciations are uncertain.
 
-The organization chart mentions Akira in particular, and all the characters shown in that chart there are also present in the final game's data, so this may be one of the last original things designed could be the basis for including characters like Jeffry Buckman and the sub-bosses in the game.
-
-
-- NAKAJIMA Yasushi, *VF: The Beginning*
+The organization chart mentions Akira in particular, and all the cut characters that are in the game's data appear as well, so this may be one of the last original things designed.
 
 Nakajima Yasushi offers some commentary in *The Beginning*:
 
@@ -608,14 +636,13 @@ Nakajima Yasushi offers some commentary in *The Beginning*:
 >
 >The three Red Scorpion fighters were originally conceived as mid-bosses. But that was a bit of a cliche too, so...
 
-Those three fighters would be Majido, Takeru, and Jeffry B. But Nakajima is likely either misremembering or not entirely informed. Majido, after all, was a regular, playable character in the location test and was only cut after he was shown to be the least chosen fighter. So perhaps he was *re-worked* to be a mid-boss along with Takeru and Jeffry B., but being conceived as such "originally" seems unlikely. Takeru and Jeffry B, as we saw above, have full character profiles and name plates and such - things I wouldn't expect from mid-bosses. (Unless they had plans to be unlockable, I suppose.)
+- NAKAJIMA Yasushi, *VF: The Beginning*
 
-In that same panel in *The Beginning,* Nakajima supposes the storyline was dropped because it was cliched, though his wording is notably non-commital (「うーん、ありがちだったからではないでしょうか。」). more pragmatic reason might be the fact that Jeffry B., Takeru, Majido and the Korscol brothers would not have a unique and balanced move set in time for the game's release, and the storyline involving them was also dropped.
+Those three fighters would be Majido, Takeru, and Jeffery B. But Nakajima is likely either misremembering or not entirely informed. Majido, after all, was a regular, playable character in the location test and was only cut after he was shown to be the least chosen fighter. So perhaps he was *re-worked* to be a mid-boss along with Takeru and Jeffry B., but being conceived as such "originally" seems unlikely. Takeru and Jeffery B, as we saw above, have full character profiles and name plates and such - things I wouldn't expect from mid-bosses. (Unless they had plans to be unlockable, I suppose.)
 
-Nakajima also commented that this was the basis for the later [Judgement 6 storyline](https://virtuafighter.fandom.com/wiki/Judgement_6).
+In that same panel in *The Beginning,* Nakajima supposes the storyline was dropped because it was clichéd, though his wording is notably non-commital (「うーん、ありがちだったからではないでしょうか。」 - "Yeaaah, maybe it's just because it was such a cliché."). A more pragmatic reason might be that Jeffry B., Takeru, and the Korscol brothers simply wouldn't be ready in time, with balanced gameplay and voice clips and so on. (Majido is the exception, of course, as he was basically finished from the location test period.) The storyline involving them was subsequently dropped.
 
-
-
+Nakajima also commented that this was the Red Scorpion concept is the basis for the later [Judgement 6 storyline](https://virtuafighter.fandom.com/wiki/Judgement_6).
 
 # Multiple Rosters
 
@@ -810,7 +837,7 @@ Now that we've discussed the early days of the game's development through the vo
 
 Virtua Fighter was built on top of Virtua Racing's code base. 
 
-TODO: how much is VR and how much is shared among other Model 1 games.
+[TODO how much is VR and how much is shared among other Model 1 games.]
 
 
 Very little of VR's code is still used in the final VF, and what is there is primarily hardware library routines: tilemap renders, text formatting, power-on init, fixed-point math, the TGP coprocessor driver, etc. There is some VR leftovers that go unused, which we'll talk about later, but the most substantial bit of Virtua Racing DNA that still exists in Virtua Fighter is the composition of the character models themselves.
@@ -970,7 +997,7 @@ A second, related caveat: while the program reads the replay and round start set
 
 # Task Names
 
-At `0xFD018C` is an array of 32 task definitions which are installed at startup by the initializer at `0xFE04A1`. Each of these tasks represents some core part of program execution and gameplay. And this table is especially useful to someone disassembling the game since there is a 5 character string attached to each one which gives a hint as to what that code does!
+At `0xFD018C` is an array of 32 task definitions which are installed at startup by the initializer at `0xFE04A1`. Each of these tasks represents some core part of program execution and gameplay. And this table is especially useful to someone disassembling the game since there is a five character string attached to each one which gives a hint as to what that code does!
 
 These strings are unused in the final game, but they were probably part of a runtime debugger that indicated which task was currently being executed.
 
@@ -983,71 +1010,360 @@ PEfc1  Efct0  Efct1  Efct2  Efct3  Efct4  AreaD  SelDs  Slct0  Slct1
 Sound  GCrak
 ```
 
-You'll notice some have 0 and 1 suffixes, indicating two instances of the same code but with different contexts in memory. These are the code for the two players. There are two consecutive strings at `0xFD0178` (right above the task list) that read `PLAYER1` and `PLAYER2` - these too may have been part of a task debugger, indicating which player "owned" that task.
+You'll notice some have 0 and 1 suffixes, indicating two instances of the same code but with different contexts in memory. These are the code for the two players. There are two consecutive strings at `0xFD0178` (right above the task list) that read `PLAYER1` and `PLAYER2` - these too were likely part of that task debugger, indicating which player "owned" that task.
 
 
 
 # Debug Tools
 
-TODO: see if we can make a better debug "master switch"
+Virtua Fighter still has a handful of debugging tools in its code: a collision system state monitor; a live fighter data readout with a position editor; a move name readout; and a pause with frame advance. All of them are intact, or nearly so, but none of them can be reached by live code.
 
-The game has several debug tools remaining, including readouts and a pause.
+The debug tools are disabled by two factors. First, there is a debug tool settings and status word at `0x5012A4`. It primarily controls the pausing mechanism, though it also enables the fighter data readout:
 
+|Bit|Purpose|
+|---|---|
+|0x00|Breakpoint on throws|
+|0x1A|Enables the fighter data readout|
+|0x1B|Pause: read button presses per game tick instead of per video frame|
+|0x1C|Pause system active|
+|0x1D|Pause: do not advance this frame|
+|0x1E|Game is paused|
+|0x1F|Enable the pause system|
 
-functions contingent on flags set on dbg__flags (0x5012A4)
+There is no code in the game that ever sets the two enable bits, so it's unclear how they were originally activated. Only bit 0x00 can actually be raised on a real cabinet, and only with an undocumented DIP switch flipped (more on that below).
 
+The other, more intractable blocker for the debug tools is the fact that all of their calling sites have been removed. That is always a bummer, as it means we can't know for sure where and when they would have been used. (Say it with me: "No reference, no context.")
+
+Well, we're in a bit of luck here. All of these debug hese tools only make sense if they run during real-time gameplay. So we need to call them from somewhere that only runs during gameplay.
+
+Remember those task names from the previous section? The task called `ParmD` is responsible for drawing the health bars, the win markers, and the timer, as well as some other current-state bookkeeping. The full meaning of the task is likely "Parameter Display," and since it only runs during a round, that's a perfect place to hook in calls to the debug tools.
+
+The master cheat below diverts the call at the end of the task code to unused ROM space at `0xFFDF00`. There we build a dispatcher with "slots" filled by default with NOPs that can be selectively replaced with individual calls to the debug tool with other cheats. This means you can run any combination of the tools at once, and with the master switch on but no tools enabled, the game behaves exactly as normal.
+
+**tl;dr: Make sure this cheat one on first before using any of the other cheats below!**
+
+```xml
+  <cheat desc="Debug: MASTER SWITCH - enable this first">
+    <comment>Turn on FIRST, then any combination of the Debug tools. If you enable it after a tool, toggle that tool off and on. Nothing visible on its own. The tools only run during a match.</comment>
+    <script state="on">
+      <action>maincpu.md@FFDF00=2DA5C0E8</action>
+      <action>maincpu.md@FFDF04=79EF00FD</action>
+      <action>maincpu.md@FFDF08=72EF73EF</action>
+      <action>maincpu.md@FFDF0C=61EF65EF</action>
+      <action>maincpu.md@FFDF10=CDCD60EF</action>
+      <action>maincpu.md@FFDF14=CDCDCDCD</action>
+      <action>maincpu.md@FFDF18=CDCDCDCD</action>
+      <action>maincpu.md@FFDF1C=CDCDCDCD</action>
+      <action>maincpu.md@FFDF20=CDCDCDCD</action>
+      <action>maincpu.md@FFDF24=CDCDCDCD</action>
+      <action>maincpu.md@FFDF28=CDCDCDCD</action>
+      <action>maincpu.md@FFDF2C=CDCDCDCD</action>
+      <action>maincpu.md@FFDF30=CDCDCDCD</action>
+      <action>maincpu.md@FFDF34=60E7CDCD</action>
+      <action>maincpu.md@FFDF38=65E761E7</action>
+      <action>maincpu.md@FFDF3C=73E772E7</action>
+      <action>maincpu.md@FFDF40=F3D679E7</action>
+      <action>maincpu.md@FFDF44=00FF8CC0</action>
+      <action>maincpu.md@FF8CBA=DF00F3D6</action>
+      <action>maincpu.mb@FF8CBE=FF</action>
+      <action>maincpu.mb@FF8CBF=00</action>
+    </script>
+    <script state="off">
+      <action>maincpu.md@FF8CBA=2DA5C0E8</action>
+      <action>maincpu.mb@FF8CBE=FD</action>
+      <action>maincpu.mb@FF8CBF=00</action>
+    </script>
+  </cheat>
+```
 
 ## State Monitor
 
-0xFD9D5D
+![](img/vf_round_state01.png)
+![](img/vf_round_state02.png)
 
-## Pause / frame advance
+This is a column of eighteen labeled flags, each showing 0 or 1, which track what is happening between the two fighters from moment to moment: whether they are close to each other, whether either one has landed a hit, whether a throw is in progress, whether someone is knocked down or in the air, and so on.
 
-dead__dbg__draw_fighter_params
- 0xfcfa81
+The labels are a mix of English and romanized Japanese. Anything with *tyuu* as a suffix is an alternate transliteration of the more common *chuu,* meaning "currently doing" in this case.
 
+|Bit|Label|Notes|
+|---|---|---|
+|0x00|rob_close|The fighters are within range of each other|
+|0x01|hit_s|P1 landed a hit|
+|0x02|hit_d|P2 landed a hit|
+|0x03|hara_stop_s|*hara* = belly|
+|0x04|hara_stop_d||
+|0x05|matchless|invincibility?|
+|0x07|attack_moment|the frame a hit connects, either side|
+|0x08|nagetyuu|a throw is happening|
+|0x09|downtyuu|a fighter is knocked down|
+|0x0A|kuutyuu|a fighter is mid-air|
+|0x0B|katahou_air|*katahou* = one side|
+|0x0C|hit_guard|A hit was blocked|
+|0x0D|attacktyuu|During an attack|
+|0x0E|te_coli_off|*te* = hand, hand collision disabled|
+|0x0F|attack_moment_s|the frame P1's hit connects|
+|0x10|attack_moment_d|the frame P2's hit connects|
+|0x11|attacktyuu_s|P1 is attacking|
+|0x12|attacktyuu_d|P2 is attacking|
+
+
+The `_s` and `_d` suffixes are P1 and P2 respectively, and they name the attacking side: `hit_s` is set when P1 hits P2. The letters themselves are never explained anywhere, but our guess is *source* and *destination*.
+
+### Technical
+
+The monitor is at `0xFD9D5D` and runs to `0xFDA1A9`. For each bit, it tests the flag, draws a 0 or 1 with the same number routine the test menu uses (`0xFF3533`), then draws the label with the test menu's string routine (`0xFF3505`). The labels are stored right inside the code, with a branch to jump over each one:
+
+```
+00fd9d67: test1   #0x0,-0x80[R25]                 ; test one bit of the status word
+00fd9d6c: setf    #0x5,RB0                        ; RB0 = that bit
+00fd9d74: jsr     0xff3533{gfx__draw_number}      ; draw 0 or 1
+00fd9d7a: movea.w 0xfd9d95,R0                     ; the label for this bit
+00fd9d84: jsr     0xff3505{gfx__draw_string}      ; draw it
+00fd9d8c: add.w   #0x80,R1                        ; next row
+00fd9d93: br      0x00fd9d9f                      ; skip over the string
+00fd9d95: "rob_close",0
+```
+
+The routine expects `R25` to point to a data structure, with the flags located 0x80 bytes before that address. Nothing in the code tells us which structure it was meant to watch, so we had to work it out from the labels. These match the status word of the collision task (`Coli_` in the task list), whose work area pointer is at `0x50132C`. The collision code sets and clears exactly these bits: bit 0 when the two fighters come into range, and bits 1 and 2 when P1 or P2 lands a hit.
+
+Requires the master switch. The cheat code loads the collision work area into `R25` and calls `0xFD9D5D`.
+
+```xml
+  <cheat desc="Debug: character status-flag monitor">
+    <comment>Needs the Debug MASTER SWITCH on.</comment>
+    <script state="on">
+      <action>maincpu.md@FFDF60=2CF3392D</action>
+      <action>maincpu.md@FFDF64=E8005013</action>
+      <action>maincpu.md@FFDF68=FD9D5DF3</action>
+      <action>maincpu.mw@FFDF6C=CA00</action>
+      <action>maincpu.md@FFDF12=DF60F3E8</action>
+      <action>maincpu.mw@FFDF16=00FF</action>
+    </script>
+    <script state="off">
+      <action>maincpu.md@FFDF12=CDCDCDCD</action>
+      <action>maincpu.mw@FFDF16=CDCD</action>
+    </script>
+  </cheat>
+```
 
 ## Runtime Data Readout
 
+![](img/vf_player_state01.png)
+![](img/vf_player_state02.png)
+
+This is a live dump of each fighter's internal data, with one labeled column per player. It shows world position, the position of the fighter's center of mass (`hara`, belly) and their position on the ground, facing angles, speeds, the current motion number and how far into it they are, the remaining recovery frames, the angle to the opponent, and more. All values update every frame.
+
+It's more than just a readout, though. It also lets each player move their own fighter around with their controller. Holding Guard enables the controls: Guard + Punch + Up or Down rotates the fighter, while Guard + Kick + a direction slides them across the stage. Each controller only affects its own fighter, so P1's controls do nothing to P2 and the reverse.
 
 
+### Technical
 
-The *actual* entry point for above:
-fcf954
+The tool's main routine is at `0xFCF954`. It runs the same block of code twice, once for each fighter. Each pass draws that fighter's data column with `0xFCFA81`, draws the move name line (see the next section), and then runs the controls handler at `0xFCFD8B`:
 
-depends on bit 1a in the debug long
+```
+fcf954  R19 = [fighter base]              ; player 1
+  ...   data column at tilemap 0x700706, move name at 0x701706
+fcf9e1  rot.w #0xf0,R5                    ; R5 = input bits 16-23, the P1 controls
+fcf9e5  bsr   0xfcfd8b{dbg__manipulate_fighter}
 
-code is uncalled though, needs a proper call site
+fcf9e8  R19 = [fighter base] + 0x1800     ; player 2
+  ...   data column at tilemap 0x700750, move name at 0x701750
+fcfa79  rot.w #0xe8,R5                    ; R5 = input bits 24-31, the P2 controls
+fcfa7d  bsr   0xfcfd8b{dbg__manipulate_fighter}
+```
 
-## Removed "Move Name" display
+The only difference between the two passes is the rotate count, which selects which player's inputs are passed to the controls handler.
 
+The data dump uses a neat trick. Each row is a load, a call to a print routine, and then the label stored inline immediately after the call:
 
+```
+mov.w <field>[R19],R0        ; the value
+jsr   <printer>              ; print it
+"label",0                    ; label stored right after the call
+```
 
-The developer tool draws a line that was meant to name the move each fighter is
-performing. It cannot, and the reason is a deliberately gutted routine.
+The print routine uses its own return address to find the label, draws it, then returns to the address *after* the string:
+
+```
+00fd00c1: mov.w 0x4[SP],R0     ; the return address points at the label
+00fd00c8: bsr   0x00fd00e9     ; draw it
+00fd00cd: add.w #0x80,R1       ; next row
+00fd00d4: add.w #0x4,SP        ; drop the return address
+00fd00d7: jmp   [R0]           ; resume past the label
+```
+
+There are three print routines for different kinds of values: a plain value (`0xFD0044`), a speed value scaled through the geometry coprocessor (`0xFD0078`), and a raw value (`0xFD00AB`). A fourth one for floating point values (`0xFD0026`) is never used. All of them begin by testing debug flag bit 0x1A and draw nothing if it is clear. The controls are handled separately, though: with bit 0x1A clear, the main routine skips the drawing and goes straight to the controls handler, so the controls work even without the display.
+
+The labels in the dump also give us the layout of the fighter data structure, which was a big help when working through the rest of the game code.
+
+`0xFCF954` has no callers. The data dump routine is called from just two places, both inside `0xFCF954`, so the whole tool is cut off from the rest of the program at a single point. And as noted above, bit 0x1A is never set anywhere. Like the State Monitor, it was presumably called every frame during gameplay.
+
+### Cheat
+
+Requires the master switch. The cheat sets debug flag bit 0x1A and calls `0xFCF954` every frame.
+
+```xml
+  <cheat desc="Debug: developer tool (both fighters, interactive)">
+    <comment>Hold Guard, then Guard+Punch+Up/Down to rotate your fighter, or Guard+Kick plus a direction to slide them. P1 pad drives P1, P2 drives P2. Needs the Debug MASTER SWITCH on.</comment>
+    <script state="on">
+      <action>maincpu.md@FFDFE0=1AF48097</action>
+      <action>maincpu.md@FFDFE4=F3000000</action>
+      <action>maincpu.md@FFDFE8=005012A4</action>
+      <action>maincpu.md@FFDFEC=F954F3E8</action>
+      <action>maincpu.mb@FFDFF0=FC</action>
+      <action>maincpu.mb@FFDFF1=00</action>
+      <action>maincpu.mb@FFDFF2=CA</action>
+      <action>maincpu.md@FFDF1E=DFE0F3E8</action>
+      <action>maincpu.mb@FFDF22=FF</action>
+      <action>maincpu.mb@FFDF23=00</action>
+    </script>
+    <script state="off">
+      <action>maincpu.md@FFDF1E=CDCDCDCD</action>
+      <action>maincpu.mb@FFDF22=CD</action>
+      <action>maincpu.mb@FFDF23=CD</action>
+    </script>
+  </cheat>
+```
+
+## Move Name Display
+
+As part of each fighter's readout, the tool draws one more line further down the screen, which was meant to show the name of the move the fighter is currently performing. With the readout running, that line is always blank. It's the one debug feature in the game that can't be restored, because the data it needs is not in the game.
+
+### Technical
+
+The line is drawn from within `0xFCF954`, in each fighter's pass:
 
 ```
 00fcf9bc: mov.w   0x200000{dead__ptr__anim_block__null}, R0
-00fcf9c3: movz.hw -0x38[R19], R1                 ; mot_num
+00fcf9c3: movz.hw -0x38[R19], R1                 ; current motion number
 00fcf9c7: jsr     0x00ff4370{dead__dbg__motion_name_lookup_stub}
 00fcf9cd: movea.w 0x701706, R1                   ; tilemap destination
 00fcf9d4: jsr     0x00ff3505{gfx__draw_string}
 ```
 
-`0xFF4370` is **a single `rsr` instruction and nothing else**. It is not a fallthrough:
-`0xFF436F` is the `rsr` that ends the previous routine, and `0xFF4370` is a second `rsr`
-byte that exists only to be called. The body was removed and the call site left in place.
+It starts with the base address of the data ROM in `R0` and the motion number in `R1`, then calls a lookup routine that should turn those into a pointer to the move's name. The result is then drawn as a string.
 
-So `R0` is never converted from a motion number into a name pointer. It keeps the value
-loaded at `0xFCF9BC`, which is the ROMX **pad** dword at `0x200000`. That dword points at
-`0x200A04`, a 50-byte block of zeros that no motion ever reaches, so the tool draws an empty
-line. (The real animation-block table starts one dword later, at `0x200004`.)
+The lookup routine at `0xFF4370` is a single `rsr` (return) instruction and nothing else. It isn't the tail end of a neighboring function either: `0xFF436F` is the return that ends the previous routine, so `0xFF4370` is a second return that exists only to be called. The body of the function was removed and the call to it was left in place.
 
-**No motion-name table was shipped.** Both ROMs were searched exhaustively: a scan of the
-full 1 MB data ROM for NUL-terminated alphanumeric runs returned 20 candidates, every one
-of them random binary that happens to fall in the printable range. The names existed only
-in a development build. This is the one disconnected feature in the game that *cannot* be
-reconnected — the code survived, the data did not.
+Since nothing changes `R0`, it is still `0x200000` when the string is drawn. That address holds a pointer to a block of 50 zero bytes, so the game draws an empty string. (The data ROM's actual motion data table starts one dword later, at `0x200004`.) Elsewhere in the code there is a default string of `null` padded to thirty characters, so the developers were expecting a name table to exist in the data ROM.
+
+It wasn't left behind, though. We searched both the program ROM and the full 1 MB data ROM for anything resembling a list of move names, and found nothing. The names only existed in a development build, and they were removed along with the lookup code.
+
+### Cheat
+
+There is nothing to restore. The line is drawn by the Runtime Data Readout cheat above, and will always be empty.
+
+## Pause / Frame Advance
+
+<!-- DRAFT NOTE: not in the original outline, but the article already had this heading. Remove if not wanted. -->
+
+The game has a freeze frame debugger. Holding P2 Guard and pressing P2 Start pauses gameplay. While paused, P1 Start advances by one frame, and P2 Start resumes.
+
+It also has a feature that makes it much more interesting: a breakpoint on throws. With one of the undocumented DIP switches set, the debugger pauses the game automatically on the next throw, no button press needed.
+
+### Technical
+
+The pause controller is at `0xFCFEEE` and is controlled entirely by bits 0x1B to 0x1F of the debug flags. Bit 0x1F is the master enable, which is never set, and nothing calls the controller. Bit 0x1D is the one that actually stops the game: on a step, the controller clears it for exactly one frame. Bit 0x1B makes the input code compare button presses against the last game tick rather than the last video frame, so a button held through several paused frames doesn't register as several presses. That's the sort of detail you only add after using the tool for real.
+
+What's missing is the other half of this system: the code that skips the game logic while bit 0x1D is set. The bit is still read elsewhere, but nothing stops the game from advancing on it anymore. So the cheat restores that check.
+
+There's more evidence that this was a working tool at some point. In the round flow code there are two copies of this check, at `0xFE2763` and `0xFE2A47`:
+
+```
+00FE2763: test1 #0x1f, 0x005012a4{dbg__flags} ; enabled?
+00FE276F: be    0x00FE278E                    ;   no  -> normal Start handling
+00FE2771: test1 #0x1e, 0x005012a4{dbg__flags} ; paused?
+00FE277D: be    0x00FE278E                    ;   no  -> normal Start handling
+00FE277F: test1 #0x1d, 0x005012a4{dbg__flags} ; mid-step?
+00FE278B: be    0x00FE283B                    ;   yes -> skip the Start check entirely
+00FE278E: mov.w 0x0040bf88, R0                ; 1P Start / 2P Start
+```
+
+These are screens that move on when someone presses Start. But while the game is paused, the Start buttons are also the debugger's controls, so without this check, stepping a frame would also skip the screen. Somebody ran into that while using the debugger and fixed it, and the fix shipped in a game where the debugger can't be enabled.
+
+Now, about that breakpoint. Bit 0x00 of the debug flags is set in exactly one place, at the end of the throw handling code, and only when DIP switch DSW3:2 is on:
+
+```
+00FEAE0B: test1 #0x11, 0x0040bfa0{dsw1__mirror}   ; DSW3:2
+00FEAE17: be    0x00FEAE21                        ;   off -> do nothing
+00FEAE19: set1  #0x0,  0x005012a4{dbg__flags}     ;   on  -> raise bit 0 on this throw
+```
+
+At first it looks like nothing ever reads that bit, as there is no `test1 #0x0` anywhere. But on the V60, `clr1` is "bit test and clear": it sets the CPU flags to the bit's value *before* clearing it. The pause controller does this every frame:
+
+```
+00FCFFA4: clr1 #0x0, 0x005012a4{dbg__flags}   ; clear bit 0, keeping its old value
+00FCFFAC: bne  0x00FCFFC7                     ; it was set -> straight to PAUSE
+00FCFFAF: test1 #0x1a, 0x0040bf80             ; otherwise, require P2 Guard...
+00FCFFBD: test1 #0x5,  0x0040bf88             ; ...and P2 Start
+00FCFFC7: set1 #0x1e, 0x005012a4{dbg__flags}  ; PAUSE
+```
+
+So with DSW3:2 on and the debugger enabled, the game freezes on its own on the next throw. Of all the code that runs during a match, the throw is the only place that raises a debug flag. Out of everything in the game, throws were what the developers wanted to stop on.
+
+DSW3:2 has no effect without the debugger, so this breakpoint does nothing on a real cabinet.
+
+### Cheat
+
+Requires the master switch. The cheat sets the master enable bit and calls the controller every frame. It also adds the missing pause check to the fighters' movement/animation task and their control task, so the fighters and their inputs stop while everything else continues to draw. Note that the round timer keeps running, so a long enough pause can still result in a time over.
+
+To try the breakpoint, set DSW3:2 to on in MAME's DIP switch menu (MAME lists all of the Model 1 I/O board switches as unused) and throw someone.
+
+```xml
+  <cheat desc="Debug: pause and frame-step">
+    <comment>Hold P2 Guard + P2 Start to freeze, P1 Start to advance one frame, P2 Start to resume. The round clock keeps running, so a long pause can still TIME OVER. With DSW3:2 on it also freezes by itself on the next throw. Needs the Debug MASTER SWITCH on.</comment>
+    <script state="on">
+      <action>maincpu.md@FFE020=1FF48097</action>
+      <action>maincpu.md@FFE024=F3000000</action>
+      <action>maincpu.md@FFE028=005012A4</action>
+      <action>maincpu.md@FFE02C=FEEEF3E8</action>
+      <action>maincpu.mb@FFE030=FC</action>
+      <action>maincpu.mb@FFE031=00</action>
+      <action>maincpu.mb@FFE032=CA</action>
+      <action>maincpu.md@FFDF24=E020F3E8</action>
+      <action>maincpu.mb@FFDF28=FF</action>
+      <action>maincpu.mb@FFDF29=00</action>
+      <action>maincpu.md@FFE100=1DF48087</action>
+      <action>maincpu.md@FFE104=F3000000</action>
+      <action>maincpu.md@FFE108=005012A4</action>
+      <action>maincpu.md@FFE10C=0DCA0364</action>
+      <action>maincpu.md@FFE110=B7841936</action>
+      <action>maincpu.md@FFE114=F3D6E036</action>
+      <action>maincpu.md@FFE118=00FEAC96</action>
+      <action>maincpu.md@FEAC8F=E100F3D6</action>
+      <action>maincpu.mb@FEAC93=FF</action>
+      <action>maincpu.mb@FEAC94=00</action>
+      <action>maincpu.mb@FEAC95=CD</action>
+      <action>maincpu.md@FFE140=1DF48087</action>
+      <action>maincpu.md@FFE144=F3000000</action>
+      <action>maincpu.md@FFE148=005012A4</action>
+      <action>maincpu.md@FFE14C=0DCA0364</action>
+      <action>maincpu.md@FFE150=95841933</action>
+      <action>maincpu.md@FFE154=1800F433</action>
+      <action>maincpu.md@FFE158=F3D60000</action>
+      <action>maincpu.md@FFE15C=00FE8754</action>
+      <action>maincpu.md@FE8749=E140F3D6</action>
+      <action>maincpu.md@FE874D=CDCD00FF</action>
+      <action>maincpu.mb@FE8751=CD</action>
+      <action>maincpu.mb@FE8752=CD</action>
+      <action>maincpu.mb@FE8753=CD</action>
+    </script>
+    <script state="off">
+      <action>maincpu.md@FFDF24=CDCDCDCD</action>
+      <action>maincpu.mb@FFDF28=CD</action>
+      <action>maincpu.mb@FFDF29=CD</action>
+      <action>maincpu.md@FEAC8F=8419360D</action>
+      <action>maincpu.mb@FEAC93=B7</action>
+      <action>maincpu.mb@FEAC94=36</action>
+      <action>maincpu.mb@FEAC95=E0</action>
+      <action>maincpu.md@FE8749=8419330D</action>
+      <action>maincpu.md@FE874D=00F43395</action>
+      <action>maincpu.mb@FE8751=18</action>
+      <action>maincpu.mb@FE8752=00</action>
+      <action>maincpu.mb@FE8753=00</action>
+    </script>
+  </cheat>
+```
 
 
 
@@ -1160,7 +1476,7 @@ LEAGUE
 TOURNAMENT BARCODE
 ```
 
-Internally, the values for choices are 0, 1, 2, and 3, and the chosen option was stored in `0x40FF34` in NVRAM back when it was a working entry in the config menu.
+Internally, the values for choices are 0, 1, 2, and 3, and the chosen option was stored in `0x40FF34` in NVRAM, back when it was a working entry in the config menu.
 
 Let's dive in and take a look at what was planned, how each mode played, and what remains in the final version of the game. A bit of a warning: this section is somewhat messy. All three competition modes, by their nature, share some components, so it's difficult to introduce one thing at a time, individually. We'll go over each mode and the graphics that remain, then we'll jump back and discuss what sort of functionality still exists for all three.
 
