@@ -45,21 +45,18 @@ It's probably no great shock to say that Virtua Racing is the direct ancestor of
 
 ![](img/vr_pitcrew.png)
 
->ドライブには使えなかったけど格闘ゲームには使えるだろうとか、格闘には使えなかったけどシューティングには使えるだろうとかいうものがチョロチョロ出てくるんですよ。さらにやっていくと、これを使えば次はこんなのができるなっていう種ができるんです。種をもうちょっと確実にしたいっていうときに、その前に発売するゲームの中で種を少し大きくするような遊びをしたりすることがあるんですよ。バーチャレーシングのピットの人たちがそう。あの人たちを動かしたら結構面白かったんで、もうちょっと動かす練習をそこですることで確実に格闘ができるって確信したんです。そんな感じで作ってましたね。
->
->...
->
->\[During a project's development,\] you start to see things pop up here and there, like, “we can't use it for a driving game, but maybe it’ll work for a fighting game,” or “we can't use it for a fighting game, but maybe it’ll work for a shooter.” And as things progress, you get "seeds": if we use this, next time we can do something like *that*. And if we want to see the potential of one of those seeds, we'll play around with it a bit in a game that is going to be released, to help it grow larger. The people of the pit crew in Virtua Racing were exactly that. Animating those people turned out to be quite interesting, so by using that to practice animating a bit more, I became convinced we could definitely do a fighting game. That's the sort of way we were working.
+{{< quote cite="SUZUKI Yū, *Gamest #117,* p.132" >}}
+ドライブには使えなかったけど格闘ゲームには使えるだろうとか、格闘には使えなかったけどシューティングには使えるだろうとかいうものがチョロチョロ出てくるんですよ。さらにやっていくと、これを使えば次はこんなのができるなっていう種ができるんです。種をもうちょっと確実にしたいっていうときに、その前に発売するゲームの中で種を少し大きくするような遊びをしたりすることがあるんですよ。バーチャレーシングのピットの人たちがそう。あの人たちを動かしたら結構面白かったんで、もうちょっと動かす練習をそこですることで確実に格闘ができるって確信したんです。そんな感じで作ってましたね。
+---
+[During a project's development,] you start to see things pop up here and there, like, “we can't use it for a driving game, but maybe it’ll work for a fighting game,” or “we can't use it for a fighting game, but maybe it’ll work for a shooter.” And as things progress, you get "seeds": if we use this, next time we can do something like *that*. And if we want to see the potential of one of those seeds, we'll play around with it a bit in a game that is going to be released, to help it grow larger. The people of the pit crew in Virtua Racing were exactly that. Animating those people turned out to be quite interesting, so by using that to practice animating a bit more, I became convinced we could definitely do a fighting game. That's the sort of way we were working.
+{{< /quote >}}
 
-- SUZUKI Yū, *Gamest #117,* p.132
 
->まずは人間がちゃんとあのハードで動かせるのかということを、密かに『V.R.』のピットクルーで試してみたんです（笑）。『V.R.』のゲーム中では、11人のピットクルーを同時に動かせたんですが、この時点で『よし、CGで格闘ゲームは作れる!』と確信し、『V.R.』の作業終了後にゴーサインが出たわけです。
->
->...
->
->First we secretly tested whether humans could move properly on that hardware, using V.R.'s pit crew (laughs). In V.R. we could move 11 pit-crew members at once, and at that point I was convinced: "right, we can make a fighting game in CG." The go-ahead came after work on V.R. finished.
-
-- SUZUKI Yū, *Beep! MD* 1993 November, p.
+{{< quote cite="- SUZUKI Yū, *Beep! MD* 1993 November, p." >}}
+まずは人間がちゃんとあのハードで動かせるのかということを、密かに『V.R.』のピットクルーで試してみたんです（笑）。『V.R.』のゲーム中では、11人のピットクルーを同時に動かせたんですが、この時点で『よし、CGで格闘ゲームは作れる!』と確信し、『V.R.』の作業終了後にゴーサインが出たわけです。
+---
+First we secretly tested whether humans could move properly on that hardware, using V.R.'s pit crew (laughs). In V.R. we could move 11 pit-crew members at once, and at that point I was convinced: "right, we can make a fighting game in CG." The go-ahead came after work on V.R. finished.
+{{< /quote >}}
 
 In other words, when you see the pit crew, the race queens, and the other humans in the game, you are seeing the earliest prototype of Virtua Fighter. And those characters survived, to some extent, to the final version of the game:
 
