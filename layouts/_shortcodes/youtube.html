@@ -1,5 +1,7 @@
+{{- $id := cond .IsNamedParams (.Get "id") (.Get 0) -}}
+{{- $start := cond .IsNamedParams (.Get "start") (.Get 1) -}}
 <div class="embed">
 	<iframe allowfullscreen="true" frameborder="0" height="349" width="425" scrolling="no"
-		src="//www.youtube.com/embed/{{ index .Params 0 }}">
+		src="//www.youtube.com/embed/{{ $id }}{{ with $start }}?start={{ . }}{{ end }}">
 	</iframe>
 </div>

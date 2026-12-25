@@ -52,9 +52,19 @@ menus:
   - name: Bluesky
     url: https://bsky.app/profile/sudden-desu.net
     weight: 50
-  - name: Support us on Patreon
-    url: https://www.patreon.com/cw/SUDDENDESU
+  # an entry with children and no url renders as "Name Child / Child", see
+  # partials/menu.html
+  - name: Support us on
+    identifier: support
     weight: 60
+  - name: Patreon
+    url: https://www.patreon.com/cw/SUDDENDESU
+    parent: support
+    weight: 10
+  - name: Ko-fi
+    url: https://ko-fi.com/suddendesu
+    parent: support
+    weight: 20
 
 services:
   googleAnalytics:

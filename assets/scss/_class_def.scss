@@ -82,6 +82,25 @@ img.zoom {
 	}
 }
 
+// Set by js/imgload.js while an image is still downloading. The spinner is the
+// image's own background, so the image covers it the moment it paints. It is a
+// SMIL-animated SVG, which the reduced-motion reset in _reset.scss cannot
+// reach, so that case gets a still copy of the same arc.
+$spinner-arc: "%3Cpath d='M20 4a16 16 0 0 1 16 16' fill='none' stroke='%23e1850a' stroke-width='4' stroke-linecap='round'";
+$spinner-ring: "%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%23e1850a' stroke-opacity='.25' stroke-width='4'/%3E";
+$spinner-svg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E";
+
+img.img-loading {
+	background:
+		$color-bg-for-light-text
+		url("#{$spinner-svg}#{$spinner-ring}#{$spinner-arc}%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 20 20' to='360 20 20' dur='0.8s' repeatCount='indefinite'/%3E%3C/path%3E%3C/svg%3E")
+		center / 2.5rem no-repeat;
+
+	@media (prefers-reduced-motion: reduce) {
+		background-image: url("#{$spinner-svg}#{$spinner-ring}#{$spinner-arc}/%3E%3C/svg%3E");
+	}
+}
+
 // {{< imgrow >}}. The figures split the row into equal columns and the images
 // stretch to fill them, so the row stays a row on narrow screens; tops are
 // aligned since captions differ in length.

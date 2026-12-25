@@ -132,6 +132,16 @@
 					background-color: transparentize($color-crt-white, 0.4);
 				}
 			}
+
+			// "Support us on Patreon / Ko-fi": several links share one item, so
+			// they cannot each take its full width
+			.menu-label {
+				padding-left: 0.5em;
+
+				& ~ a {
+					width: auto;
+				}
+			}
 		}
 	}
 }

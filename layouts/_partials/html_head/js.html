@@ -1,4 +1,5 @@
-{{- with resources.Get "js/prettydasm.js" }}
+{{- range slice "js/prettydasm.js" "js/imgload.js" }}
+{{- with resources.Get . }}
 {{- if eq hugo.Environment "development" }}
 {{- with . | js.Build }}
 <script src="{{ .RelPermalink }}"></script>
@@ -7,6 +8,7 @@
 {{- $opts := dict "minify" true }}
 {{- with . | js.Build $opts | fingerprint }}
 <script src="{{ .RelPermalink }}" integrity="{{- .Data.Integrity }}" crossorigin="anonymous"></script>
+{{- end }}
 {{- end }}
 {{- end }}
 {{- end }}
