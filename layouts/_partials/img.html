@@ -37,13 +37,31 @@ What it does:
 {{- $pixelScaleMax := site.Params.image_rules.pixel_scale_max | default 4 -}}
 
 {{- $res := "" -}}
+{{- $svgW := 0 }}{{ $svgH := 0 -}}
 {{- if not (or (strings.HasPrefix $src "http") (strings.HasPrefix $src "//") (strings.HasPrefix $src "data:")) -}}
 {{- with $page.Resources.GetMatch (strings.TrimPrefix "./" $src) -}}
 {{- if eq .ResourceType "image" -}}
 {{/* SVGs are images Hugo can neither measure nor resize: serve the file as-is.
      Not minified either -- Hugo's SVG minifier trims the whitespace around <tspan>s
      and ignores xml:space, so "+0 Start" renders as "+0Start". */}}
-{{- if reflect.IsImageResourceProcessable . }}{{ $res = . }}{{ else }}{{ $src = .RelPermalink }}{{ end -}}
+{{- if reflect.IsImageResourceProcessable . }}{{ $res = . }}{{ else }}{{ $src = .RelPermalink -}}
+{{/* Lazy images need dimensions to reserve their space, so take them from the
+     root <svg> tag: width/height when unitless, else the viewBox. */}}
+{{- with findRE `<svg\b[^>]*>` .Content 1 -}}
+{{- $tag := index . 0 -}}
+{{- with findRESubmatch `\swidth="([0-9.]+)"` $tag 1 }}{{ $svgW = index . 0 1 | float | math.Round | int }}{{ end -}}
+{{- with findRESubmatch `\sheight="([0-9.]+)"` $tag 1 }}{{ $svgH = index . 0 1 | float | math.Round | int }}{{ end -}}
+{{- if not (and $svgW $svgH) -}}
+{{- with findRESubmatch `\sviewBox="[-0-9.]+[\s,]+[-0-9.]+[\s,]+([0-9.]+)[\s,]+([0-9.]+)"` $tag 1 -}}
+{{- $svgW = index . 0 1 | float | math.Round | int }}{{ $svgH = index . 0 2 | float | math.Round | int -}}
+{{- end -}}
+{{- end -}}
+{{- end -}}
+{{- end -}}
+{{- end -}}
+{{- else -}}
+{{- if not (strings.HasPrefix $src "/") -}}
+{{- warnf "img: %q not found in the page bundle of %s" $src $page.Path -}}
 {{- end -}}
 {{- end -}}
 {{- end -}}
@@ -102,6 +120,7 @@ What it does:
   {{- end -}}
 {{- else -}}
   {{- $attrs = printf `src=%q alt=%q decoding="async"` ($src | safeURL) $alt -}}
+  {{- if and $svgW $svgH }}{{ $attrs = printf `%s width="%d" height="%d"` $attrs $svgW $svgH }}{{ end -}}
   {{- with $imgclass }}{{ $attrs = printf `%s class=%q` $attrs . }}{{ end -}}
 {{- end -}}
 
