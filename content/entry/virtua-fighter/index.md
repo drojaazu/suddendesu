@@ -271,7 +271,7 @@ The collision, then, follows the actual motion of the limbs. And when the collis
 
 This is what Ishii meant when he said, "the motion itself is the game system and the game balance." What you see is what actually hits, and that makes the movement the most reliable information on the screen.
 
-A core philosophy for the game had emerged: elegant simplicity, grounded in reality, with the characters on screen acting as a pure extension of the player at the controls. The truth is that, while not explicitly states, Virtua Fighter leaned further into *sports game* territory than into the style of other fighting game up to that point. Kataoka Hiroshi said as much when contrasting his new game Fighting Vipers with VF:
+A core philosophy for the game had emerged: elegant simplicity, grounded in reality, with the characters on screen acting as a pure extension of the player at the controls. The truth is that Virtua Fighter leaned further into *sports game* territory than into the style of other fighting game up to that point. Kataoka Hiroshi said as much when contrasting his new game Fighting Vipers with VF:
 
 
 {{< quote cite="KATAOKA Hiroshi *Saturn Fan*, 1995 December, p.86" >}}
@@ -308,7 +308,7 @@ When [profiling lead designer Ishii](#ishii-as-lead-designer) above, we briefly 
 
 We quoted extensively from the book *Video Game no Kataribe-tachi (Video Game Storytellers)* above, specifically from Chapter 2: *「バーチャファイター」のプロトタイプに込められた ゲームデザイナー石井精一の人生 (The life of game designer Ishii Seiichi, poured into the Virtua Fighter prototype).*
 
-While there are some great details about Ishii's influences and his history with AM2, about his process and the tooling used, the book does not firmly describe what was the substance of this "prototype". The two most descriptive lines we get are these two.
+While there are some great details about Ishii's influences and his history with AM2, about his process and the tooling used, the book does not firmly describe the substance of this "prototype". The most descriptive lines we get are these two.
 
 {{< quote cite="KUROKAWA Fumio, *Video Game no Kataribe-tachi*, p.35" >}}
 また、石井は与えられた仕事のかたわらで空き時間を活用し、**1人でコツコツと3DCGゲームのプロトタイプを試行錯誤しながら作っていた。**これがのちの「バーチャファイター」につながっていく。
@@ -324,7 +324,7 @@ Over the next few days I made the minimum set of basic motions and finished it a
 
 For a while, I had a hard time believing that Ishii made an actual, running, interactive prototype. No doubt that Ishii is intelligent and knows his way around technology, but he was primarily a designer. A full-fledged fighting game prototype, especially one in true 3D, is not a simple task. I originally had a paragraph suggesting that maybe the use of the word "prototype" wasn't accurate, that it was pre-scripted animations playing. But I think I was just underestimating him and an apology is owed.
 
-Kurokawa says clearly that Ishii was working on a "3DCG game" in his spare time, and qualifies it with "bit by bit" and "by trial and error." Ishii too says that his prototype was *running* on the SGI machine. But what realy convinced me was the fact that this demo is what gave Ishii his leadership role. You don't get that with just some animations, even if they are impressive; that's already part of the job. You get a leadership role by going *above and beyond.*
+Kurokawa says clearly that Ishii was working on a "3DCG game" in his spare time, and qualifies it with "bit by bit" and "by trial and error." Ishii too says that his prototype was *running* on the SGI machine. But what realy convinced me was the fact that this demo is what gave Ishii his leadership role. You don't get that with just some animations, even if they are impressive; that's already part of the job of a 3D designer. You get a leadership role by going *above and beyond.*
 
 Given the time frame of the game's development, Ishii's prototype is likely to be the Christmas Eve 1992 prototype.
 
@@ -352,7 +352,7 @@ At 100 polygons, this is about what you get.
 But as you can tell from the fact that he's holding a proper fighting stance, even in this state he could be controlled on screen.
 {{< /quote >}}
 
-This caption in *VF: The Beginning* for the blue character tells us plainly that it was controllable on screen. And this quote AM2 member Kataoka Hiroshi (who would later lead the development of Fighting Vipers) is likely corroborates that:
+This caption in *VF: The Beginning* about the blue character tells us plainly that it was controllable on screen. And this quote from AM2 member Kataoka Hiroshi (who would later lead the development of Fighting Vipers) corroborates that:
 
 {{< quote cite="KATAOKA Hiroshi, *Virtua Fighter 20th Anniversary website*, Interviews" >}}
 初代VFのプロトタイプ「バーチャルファイターズ」がCGワークステーション上で動いているのを見た時のことは忘れられません。
@@ -379,7 +379,7 @@ The title card says "VF1 PROTOTYPE - Powered by SGI," then fades to another titl
 
 The combined implication of the Engrish-y title cards and the polygon count variance is that this is the earliest footage of the game, the birth of Virtua Fighter, with developers still testing hardware capabilities. And that is somewhat true. It *is* the earliest footage... **of the Saturn port.**
 
-The biggest clue is the characters themselves: Akira is present (in his final black gi instead of the early white gi version, no less); there's no Shiba or GI or Anego or Aniki or Red/Blue Fighter; Jeffry and Lau have their proper names, instead of the earlier Willie/Tao. This is the final lineup in a game that was making changes to the roster all the way toi the last minute (we'll talk more about that in depth below).
+The biggest clue is the characters themselves: Akira is present (in his final black gi instead of his initial white gi form); there's no Shiba or GI or Anego or Aniki or Red/Blue Fighter; Jeffry and Lau have their proper names, instead of the earlier Willie/Tao. This is the final lineup in a game that was making changes to the roster all the way toi the last minute (we'll talk more about that in depth below).
 
 You see, *The Beginning* has the same footage, though presented slightly differently, with a caption explaining that it is a simulation *for the Saturn version.*
 
@@ -455,7 +455,7 @@ Listen closely at the 0:24 mark: Red Fighter launches into the air with a kick a
 
 (The roar was removed from the fighting, but it still exists in the sound test as `tigar` and is used as a sample at the very start of the `music5` track.)
 
-![The instruction card from this version](img/vf_50percent_card.png)
+![The instruction card from this version](img/vf_50percent_card.jpg)
 
 ### Running in Tournament Mode
 
@@ -657,7 +657,7 @@ One of the tasks given to the team was to come up with "main character," a face 
 
 At the same time, it was reported that Shiba had brought in the least income at the location test. Instead of being cut, he was renamed to Majido Ab Dul and demoted from being a playable character.
 
-The abandoned US solder character concept was revived and given a refresh, which introduced Jeffery Buckman to the cast.
+The abandoned US soldier character concept was revived and given a refresh, which introduced Jeffery Buckman to the cast.
 
 And a design competing with Akira for the main character was further evolved into the Ryūshōji Takeru, a kind of "dark" Akira.
 
@@ -887,14 +887,18 @@ We know these are from the "final rush" to fill out the game with "character," d
 Upper image:
 
 >最終ステージ  ジェフリーの場合
+>
 >Final Stage for Jeffry
 
 Lower image:
+
 >憎いサメと最後の戦い!! 
+>
 >The final battle against that abominable shark!!
 
 
 >船をかえせ!!
+>
 >Give me back my boat!!
 
 I mean, the images speak for themselves. In later games, Jeffry's backstory is fleshed out further: he seems to defeat the one creature that bested him, the eight meter long Satan Shark. The basic concept was around since the first game, it seems, though the use of Jaws as a placeholder is amusing.
@@ -904,9 +908,11 @@ I mean, the images speak for themselves. In later games, Jeffry's backstory is f
 Upper image:
 
 >最終ステージ  サラの場合  ジャッキーの場合 
+>
 >Final Stage for Sarah and Jacky
 
 >サラを洗脳した軍人
+>
 >The soldier who brainwashed Sarah
 
 >タイムアウトになると F-1が 走ってきて ひかれます
@@ -915,9 +921,11 @@ Upper image:
 Lower image:
 
 >この後 VRと同じエンディングが 始まります。
+>
 >After this, the same ending from VR starts.
 
 >1位ジャッキー / 2位ウルフ / 3位ジェフリー
+>
 > 1st Jacky / 2nd Wolf / 3rd Jeffery
 
 While still being firmly in the realm of "this is just silly," this is also pretty interesting. We have two direct reference to Virtua Racing here: the Bay Bridge stage and the ending. We've also got Jeffery as a character here, though his name is written as JEFFRT for some reason? Once is a type but twice is suspicious. Maybe the decision to rename Willie had happened but the "original" Jeffery was not yet cut, and the JEFFRT is somekind of differentiating spelling...? Or maybe they misread Y as T... twice?
@@ -1043,7 +1051,9 @@ The two earliest charcaters were Red and Blue, first appearing in that December 
 ![](img/vf_red_model2.jpg)
 
 ![](img/vf_blue_model2_01.jpg)
+
 ![](img/vf_blue_model2_02.jpg)
+
 ![](img/vf_blue_model2_03.jpg)
 
 It seems that these June 1993 models had two versions, and it's unclear which is newer and which is older. For example, here is the "alternate" Red and Blue:
@@ -1251,7 +1261,7 @@ The resemblance is notable, to say the least. It's easy to see why the name was 
 
 There wasn't much evolution with Pai. She first appeared as part of the "near final" roster of the July 1993 and never saw significant changes after that.
 
-![](img/vf_pai_early1.jpg)
+![](img/vf_early_pai1.jpg)
 
 {{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi*, p.44" >}}
 そのパイは、お茶のコマーシャルに出演していたモデルの子にインスパイアされて、私がオリジナルのデザインを描きました
