@@ -12,19 +12,19 @@ tags:
 draft: false
 ---
 
-Near the top of the pantheon of the Great Works of Sega's golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits Virtua Fighter. At a time when Street Fighter II was the indisputable master of versus fighting games, Sega rose to challenge and released the first true 3D CG fighter. The impact the game had on the Japanese arcade scene really cannot be overstated, and its port to the Saturn became it's first "killer app" that moved initial console sales.
+Near the top of the pantheon of the Great Works of Sega's golden years, alongside legends like Sonic, Bare Knuckle, Phantasy Star, and Sakura Taisen, sits Virtua Fighter. At a time when Street Fighter II was the indisputable master of versus fighting games, Sega rose to challenge and released the first true 3D CG fighter. The impact the game had on the Japanese arcade scene really cannot be overstated, and its port to the Saturn became its first "killer app" that moved initial console sales.
 
-Looking in to the game's data felt like treading on holy ground, but what we found was fascinating. I think even long-time, hardcore fans of the game will be surprised by some of this. Let's get into it.
+Looking into the game's data felt like treading on holy ground, but what we found was fascinating. I think even long-time, hardcore fans of the game will be surprised by some of this. Let's get into it.
 
 <!--more-->
 
 # Early Development and Design
 
-Before we dive into the data itself, let's talk about the game's development history and the original vision for the game. There is rather surprising amount of information and materials from the earliest era of Virtua Fighter's existence all the way through to its release. That there has been so much retrospective speaks to the massive importance of the series to fighting game culture and the sizable impact it had on that scene in Japan. Despite this, it seems there hasn't been much in-depth discussion in English about the topic and what is out there has bits of misinformation and misinterpretationbs. Let's sift through these materials and try to understand the evolution of the game's development and its design.
+Before we dive into the data itself, let's talk about the game's development history and the original vision for the game. There is a rather surprising amount of information and materials from the earliest era of Virtua Fighter's existence all the way through to its release. That there has been so much retrospective speaks to the massive importance of the series to fighting game culture and the sizable impact it had on that scene in Japan. Despite this, it seems there hasn't been much in-depth discussion in English about the topic and what is out there has bits of misinformation and misinterpretations. Let's sift through these materials and try to understand the evolution of the game's development and its design.
 
 ## Virtua Racing
 
-It's probably no great shock to say that Virtua Racing is the direct ancestor of Virtua Fighter. The code for VR was clearly used as the base for VF, and there are a handful of graphics and several dangling bits of code from VR that ended up left over (which we'll discuss later). But that is incidental to the discussion: the true lineage of Virtua Fighter begins *inside Virtua Racing itself*.
+It's probably no great shock to say that Virtua Racing is the direct ancestor of Virtua Fighter. The code for VR was clearly used as the base for VF, and there are a few bits of code and data from VR that ended up left over. But that is incidental to the discussion: the true lineage of Virtua Fighter begins *inside Virtua Racing itself*.
 
 ![](img/vr_pitcrew.png)
 
@@ -34,7 +34,7 @@ It's probably no great shock to say that Virtua Racing is the direct ancestor of
 [During a project's development,] you start to see things pop up here and there, like, “we can't use it for a driving game, but maybe it’ll work for a fighting game,” or “we can't use it for a fighting game, but maybe it’ll work for a shooter.” And as things progress, you get "seeds": if we use this, next time we can do something like *that*. And if we want to see the potential of one of those seeds, we'll play around with it a bit in a game that is going to be released, to help it grow larger. The people of the pit crew in Virtua Racing were exactly that. Animating those people turned out to be quite interesting, so by using that to practice animating a bit more, I became convinced we could definitely do a fighting game. That's the sort of way we were working.
 {{< /quote >}}
 
-{{< quote cite="SUZUKI Yū, *Beep! MD* 1993 November, p." >}}
+{{< quote cite="SUZUKI Yū, *Beep! MD* 1993 November, p.102" >}}
 まずは人間がちゃんとあのハードで動かせるのかということを、密かに『V.R.』のピットクルーで試してみたんです（笑）。『V.R.』のゲーム中では、11人のピットクルーを同時に動かせたんですが、この時点で『よし、CGで格闘ゲームは作れる!』と確信し、『V.R.』の作業終了後にゴーサインが出たわけです。
 ---
 First we secretly tested whether humans could move properly on that hardware, using V.R.'s pit crew (laughs). In V.R. we could move 11 pit-crew members at once, and at that point I was convinced: "right, we can make a fighting game in CG." The go-ahead came after work on V.R. finished.
@@ -46,11 +46,11 @@ In other words, when you see the pit crew, the race queens, and the other humans
 
 Both games have the same 16 elements to their body, with identical indexing. In other words, though the meshes became more detailed and the motions more fluid, the structural composition remained unchanged all the way to the final product.
 
-(You may notice the lack of bones in the hands despite Akira clearly opening and closing his fist in the attract mode. That's because all hand animations in the game are actually seperate meshes for each frame of movement.)
+(You may notice the lack of bones in the hands despite Akira clearly opening and closing his fist in the attract mode. That's because all hand animations in the game are actually separate meshes for each frame of movement.)
 
 ### "Motion Test of V.F." Video
 
-At some point during towards the end of Virtua Racing's development, Suzuki Yū brought a video tape to the office of managing director Suzuki Hisashi, saying, "This is just something were messing around with, but..."
+At some point towards the end of Virtua Racing's development, Suzuki Yū brought a video tape to the office of managing director Suzuki Hisashi, saying, "This is just something we're messing around with, but..."
 
 {{< quote cite="SUZUKI Hisashi, *Video Game no Kataribe-tachi*, pp.142, 144" >}}
 ビデオテープが回ると、『バーチャレーシング』のピットクルーが出てきたんだが、その動きはゲーム中にはなかった、独自のものだったんだ。人型モデルの関節を動かすデモだったんだ。『バーチャファイター』の原型だよ。
@@ -62,9 +62,9 @@ When the tape rolled, *Virtua Racing*'s pit crew came out — but their movement
 In an era when people said you couldn't possibly move humans in 3DCG, that it was crazy to think you could, Yu came to me saying he wanted to do it. That's what's so amazing about him.
 {{< /quote >}}
 
-Once again, the pit crew and experiments with their motion are highlighted as the impetus for the creation of Fighter, that animated 3DCG humans were possible. Suzuki H. unfortunately does go into any further detail about what was on the tape.
+Once again, the pit crew and experiments with their motion are highlighted as the impetus for the creation of Fighter, that animated 3DCG humans were possible. Suzuki H. unfortunately does not go into any further detail about what was on the tape.
 
-From the term "pit crew," we probably imagine exactly that: the humans changing the tires and gassing up the car before falliung back on to their butts. Not exactly the most impressive piece of animation, especially in the context of trying to demo technology for a future game. But there are a couple key takeaways from the quotes above that repaint the picture.
+From the term "pit crew," we probably imagine exactly that: the humans changing the tires and gassing up the car before falling back on to their butts. Not exactly the most impressive piece of animation, especially in the context of trying to demo technology for a future game. But there are a couple key takeaways from the quotes above that repaint the picture.
 
 The quote from Suzuki Y. earlier in this section says that they were able to get 11 pit crew members on screen at once, and that was what convinced him a fighting game could be made - but there certainly aren't 11 pit crew models on screen at once in the game. Suzuki H. says that the pit crew came out, but "their movements weren't anything in the game; they were original."
 
@@ -78,13 +78,13 @@ Now, with that in mind, let's turn to the *Virtua Fighter History* disc for Drea
 
 This first video is titled "Virtua Racing - Motion Test of V.F." And instead of the pit crew, it's the ending scene.
 
-We could write this off as the *History* disc producer having the same thought I did, that their notes say "the characters in VR where motion tests for VF" and they used the ending since it's the best example of human movement in the game... but lets take a closer look at the video.
+We could write this off as the *History* disc producer having the same thought I did, that their notes say "the characters in VR were motion tests for VF" and they used the ending since it's the best example of human movement in the game... but let's take a closer look at the video.
 
 Note that the camera angle is tighter on the drivers than it normally is, and that there are only *two* of those drivers instead of three; there are no photographers or reporters; in the grassy space below the billboard there is an odd yellow object that pops out of existence when the camera rotates; there is no staff roll text overlay; and the podium girl awarding second place does not switch hand models when placing the wreath. It remains stuck to her hand while the winner remains wreath-less.
 
-The scene is buggy and sparse compared to the final. It's clearly an early version of the ending. I don't think there was any mistake on the part of the *History* disc producers. This video was intentionally associated with Virtua Fighter and specifically included on the disc
+The scene is buggy and sparse compared to the final. It's clearly an early version of the ending. I don't think there was any mistake on the part of the *History* disc producers. This video was intentionally associated with Virtua Fighter and specifically included on the disc.
 
-There is also this screenshot from the October 1995 issue *Sega Saturn Magazine,* as part of a retrospective on Virtua Fighter.
+There is also this screenshot from the October 1995 issue of *Sega Saturn Magazine,* as part of a retrospective on Virtua Fighter.
 
 ![](img/vr_ending_ssm_199510.jpg)
 
@@ -98,11 +98,11 @@ Here it very clearly makes the connection with the ending and the 11 characters 
 
 My belief is that both Suzuki Y. and Suzuki H., when speaking about the "pit crew," are actually referring to the human characters in the game in general. They may be (somewhat erroneously) extending the term to include the race queens, reporters, cameramen, and so on.
 
-And I have a feeling, then, that the "Motion Test of V.F." video is exactly it's labeled: a test of whether the human characters could move naturally and believably in a relatively complex scene. It was then refined and used as the ending to the game.
+And I have a feeling, then, that the "Motion Test of V.F." video is exactly what it's labeled: a test of whether the human characters could move naturally and believably in a relatively complex scene. It was then refined and used as the ending to the game.
 
 It is even possible that this video was the tape shown to Suzuki Hisashi in his office, though that is just conjecture.
 
-The *Sega Saturn Magazine* screenshot has an additional interesting implication. I am pretty confident in my Japanese, but I still asked a couple native speakers about the conjunction in the second sentence. They agreed: the implication is that the second clause is a result of the first. That is to say, *Virtua Fighter got its project approval from the ending scene from Virtua Racing and it's 11 on-screen characters.*
+The *Sega Saturn Magazine* screenshot has an additional interesting implication. I am pretty confident in my Japanese, but I still asked a couple native speakers about the conjunction in the second sentence. They agreed: the implication is that the second clause is a result of the first. That is to say, *Virtua Fighter got its project approval from the ending scene from Virtua Racing and its 11 on-screen characters.*
 
 I admit, there is a fair bit of assumption and inference here, so if anyone could get Suzuki or Ishii on the line to clear things up, I'd appreciate it.
 
@@ -118,13 +118,13 @@ In Summer 1992, as the development on VR was starting to wrap up, Suzuki Yū app
 In Japan, where abbreviations are in everyday use, saying 'virtual' alone takes you all the way to 'virtual reality', so that's fine. But in America, 'Virtual Racing' takes on an odd meaning. So this time — if nobody's going to understand it anyway — we drop the L. For Sega, from now on, the word that means virtual reality will be 'Virtua'. **Virtua Racing, Virtua Battler**, all sorts — I'd like to carry it forward as a 'Virtua series'. I think the new market, things to do with virtual, will become a trend of its own. I have that feeling. I'd like it to become one stream at Sega, like the big *taikan* series.
 {{< /quote >}}
 
-Whether the title was not fully decided or whether Suzuki was just being coy we can't say, but name-dropping a "battle" game as part of a new Virtua series was subtle clue of what was on his mind, I think.
+Whether the title was not fully decided or whether Suzuki was just being coy we can't say, but name-dropping a "battle" game as part of a new Virtua series was a subtle clue of what was on his mind, I think.
 
 (It's worth noting too that, as we'll [discuss later](#barcode-battle), there was a barcode-based tournament mode in Fighter for a short while, emulating the popular *Barcode Battler* toy at the time. We shouldn't read too much into just one sentence with an off-hand comment, but his use of the word "battler" here is interesting. Such English-origin phrases like that generally arise from trends, and at that time, "battler" would definitely be associated with the toy. It's possible Suzuki at least had an idea of implementing a *Barcode Battler* style into one of his future games, if not Fighter in particular.)
 
 ## Ishii as Lead Designer
 
-Suzuki is the name most associated with Fighter's development, and rightly so as the game's director. But much of what made Virtua Fighter as we know is owed to its lead designer, ISHII Seiichi.
+Suzuki is the name most associated with Fighter's development, and rightly so as the game's director. But much of what made Virtua Fighter as we know it is owed to its lead designer, ISHII Seiichi.
 
 ![Ishii Seiichi on the left, with music composer Nakamura Takayuki on the right, July 1993](img/vf_ishii_nakamura_gamest100extra.jpg)
 
@@ -142,7 +142,7 @@ Consoles only really became able to use 3DCG from 1994, when the PlayStation and
 And even in arcades, the only company doing real-time 3DCG game development then was Namco, so I wanted to be part of it at Sega from the very start. 3DCG is taken for granted now on PC and consoles, so how I felt then is probably difficult for people to understand…
 {{< /quote >}}
 
-His wishes were granted when he was hired by Sega in 1990 and assigned to [Sega R&D Division #8](https://segaretro.org/Sega_R%26D_8) (soon be restructured into the much more well-known [Sega AM2](https://segaretro.org/Sega_AM2)) under the lead of Suzuki Yū. He was at the forefront of 3D polygonal gaming at Sega with his assignment to Virtua Racing.
+His wishes were granted when he was hired by Sega in 1990 and assigned to [Sega R&D Division #8](https://segaretro.org/Sega_R%26D_8) (soon to be restructured into the much more well-known [Sega AM2](https://segaretro.org/Sega_AM2)) under the lead of Suzuki Yū. He was at the forefront of 3D polygonal gaming at Sega with his assignment to Virtua Racing.
 
 {{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi*, p.34" >}}
 [『バーチャレーシング』の]3DCGデザイナーは自分しかいなかったので、裕さんの直属でした。そのおかげで『バーチャレーシング』ができるまで、ゲーム作りに関していろいろ学ぶことができましたし、それは今でもすごい財産になっていると思います。
@@ -168,7 +168,7 @@ Virtua Racing was a commercial and critical success. It was understood that Figh
 ---
 The pit crew's motion was made by registering a pose every few frames and interpolating the frames in between. I didn't think that way was good enough to get the realistic motion Virtua Fighter needed.
 ...
-To make a game based on realistic movement like Virtua Fighter, you needed a method different from 2D game methodology. I was searching for it and agonising over what to do. In parallel, something like confidence in my own sense of motion design had grown in me.
+To make a game based on realistic movement like Virtua Fighter, you needed a method different from 2D game methodology. I was searching for it and agonizing over what to do. In parallel, something like confidence in my own sense of motion design had grown in me.
 Then it came to me: 'If I just make fighting motion that the CG designers and programmers accept, maybe something big will change. Couldn't that be the first step — the thing that decides the game's direction?' I was cycling home at the time, so I decided: 'Tomorrow, when I get to work, I'll try making the motion myself.'
 {{< /quote >}}
 
@@ -190,7 +190,7 @@ I think what let me work that fast was that I'd been studying human movement wit
 
 The IK tools in Softimage, which were a relatively new feature at the time, allowed Ishii to animate far faster than had been possible on Virtua Racing. 
 
-The details on what exactly went into his demo asied from smooth animation is unclear; we'll theorize on that in the [Development Builds](#development-builds) section below. But whatever it was, it clearly impressed Suzuki. Upon seeing it, he assigned Ishii to the role of Development Lead for Virtua Fighter.
+The details on what exactly went into his demo aside from smooth animation are unclear; we'll theorize on that in the [Development Builds](#development-builds) section below. But whatever it was, it clearly impressed Suzuki. Upon seeing it, he assigned Ishii to the role of Development Lead for Virtua Fighter.
 
 ### Test Footage
 
@@ -204,13 +204,13 @@ It's interesting footage, but there is no accompanying commentary, nor have I fo
 
 {{< youtube gbACLwnsv2w >}}
 
-The next clip is appropriately labeled "Battle Motion Test." There are essentially two parts: one with a pair of broad-chested brawlers, and then what is clearly an early version of Jacky. The two brawlers exchange some punches and kicks, but the animation is noticably stiff and slow and unnatural. Meanwhile, the clip of Jacky shadow boxing is fast, fluid and extremely realistic compared to the other two.
+The next clip is appropriately labeled "Battle Motion Test." There are essentially two parts: one with a pair of broad-chested brawlers, and then what is clearly an early version of Jacky. The two brawlers exchange some punches and kicks, but the animation is noticeably stiff and slow and unnatural. Meanwhile, the clip of Jacky shadow boxing is fast, fluid and extremely realistic compared to the other two.
 
-I have a feeling that the Jacky clip was part of the inverse kinematics work that Ishii did.Unfortunately there is no high kick in the video clip, which is the one thing we could reliably link, but the difference in motion quality between the two is like night and day.
+I have a feeling that the Jacky clip was part of the inverse kinematics work that Ishii did. Unfortunately there is no high kick in the video clip, which is the one thing we could reliably link, but the difference in motion quality between the two is like night and day.
 
 # Initial Design Philosophy
 
-In 1993, Street Fighter 2 was at the peak of its mania in Japan. It would be understandable, then, to emulate the style and tropes of that game but in three dimensions. Suzuki and Ishii, however, had their own ideas.
+In 1993, Street Fighter II was at the peak of its mania in Japan. It would be understandable, then, to emulate the style and tropes of that game but in three dimensions. Suzuki and Ishii, however, had their own ideas.
 
 ## Martial Arts, Not Street Fights
 
@@ -232,12 +232,12 @@ Ishii's vision for the game was two athletes sparring, of martial artists in the
 
 The game stores no speed, power or defense for any character, and health is a game difficulty setting applying equally to both players. Everything that separates one fighter from another lives in their movements and the attributes of those movements, like damage, recovery delay, string timing, and knockback. The game is thus balanced by motion and not by character attributes.
 
-(The exception to this is that some characters have different skeletons: Lau, Jacky, Kage and Akira share a "default," while Sarah and Pai have their own, and then Jeffry, Wold and Dural each have a unique skeleton. This *may* have been part of the last minute "characterization" that we'll [talk about later](#gameplay-changes-per-character), and not a part of the original design.)
+(The exception to this is that some characters have different skeletons: Lau, Jacky, Kage and Akira share a "default," while Sarah and Pai have their own, and then Jeffry, Wolf and Dural each have a unique skeleton. This *may* have been part of the last minute "characterization" that we'll [talk about later](#gameplay-changes-per-character), and not a part of the original design.)
 
 To that end, the characters were originally little more than "skins" to identify each player:
 
 {{< quote cite="SUZUKI Yū, *GAMEST #117,* p.133" >}}
-場する8人、本当は性格づけする予定はなかったんです。それほど感情移入させなくてもいいと。プレイして爽快感が味わえるくらいまでのものだったんですよね。
+登場する8人、本当は性格づけする予定はなかったんです。それほど感情移入させなくてもいいと。プレイして爽快感が味わえるくらいまでのものだったんですよね。
 ...
 アキラになって闘うのではなくて、サラになって闘えるというものではなくて、自分がパワーアップするんですよね。キャラクターはすごく単純な動きしかないんですよ。個性がないといわれるとそれまでなんだけど、ところがもしウチの開発の誰かがやる。そのやっているところは見せない。でも画面を見るだけで誰がやっているのかというのがわかっちゃうんです。これはウチの開発のアイツだってね。
 **プレイしている本人がそのまま強くなった形で現れるゲームだったんですよ。**これって面白いなって飛びつきましたね。でもこういうのって宣伝の仕方が難しかったり、わかってもらうにはやってもらうしかなくて。成立させるのが非常に難しかったんですよ。当初はそんな感じでいこうと思っていたんです。
@@ -271,10 +271,10 @@ The collision, then, follows the actual motion of the limbs. And when the collis
 
 This is what Ishii meant when he said, "the motion itself is the game system and the game balance." What you see is what actually hits, and that makes the movement the most reliable information on the screen.
 
-A core philosophy for the game had emerged: elegant simplicity, grounded in reality, with the characters on screen acting as a pure extension of the player at the controls. The truth is that Virtua Fighter leaned further into *sports game* territory than into the style of other fighting game up to that point. Kataoka Hiroshi said as much when contrasting his new game Fighting Vipers with VF:
+A core philosophy for the game had emerged: elegant simplicity, grounded in reality, with the characters on screen acting as a pure extension of the player at the controls. The truth is that Virtua Fighter leaned further into *sports game* territory than into the style of other fighting games up to that point. Kataoka Hiroshi said as much when contrasting his new game Fighting Vipers with VF:
 
 
-{{< quote cite="KATAOKA Hiroshi *Saturn Fan*, 1995 December, p.86" >}}
+{{< quote cite="KATAOKA Hiroshi, *Saturn Fan*, 1995 December, p.86" >}}
 「『VF』はどちらかというとスポーツの要素が大きい。こちら[ファイティングバイパーズ]はなんでもありのケンカですから」
 ---
 *VF* has more of a sports element. This one [Fighting Vipers] is an anything-goes brawl.
@@ -324,7 +324,7 @@ Over the next few days I made the minimum set of basic motions and finished it a
 
 For a while, I had a hard time believing that Ishii made an actual, running, interactive prototype. No doubt that Ishii is intelligent and knows his way around technology, but he was primarily a designer. A full-fledged fighting game prototype, especially one in true 3D, is not a simple task. I originally had a paragraph suggesting that maybe the use of the word "prototype" wasn't accurate, that it was pre-scripted animations playing. But I think I was just underestimating him and an apology is owed.
 
-Kurokawa says clearly that Ishii was working on a "3DCG game" in his spare time, and qualifies it with "bit by bit" and "by trial and error." Ishii too says that his prototype was *running* on the SGI machine. But what realy convinced me was the fact that this demo is what gave Ishii his leadership role. You don't get that with just some animations, even if they are impressive; that's already part of the job of a 3D designer. You get a leadership role by going *above and beyond.*
+Kurokawa says clearly that Ishii was working on a "3DCG game" in his spare time, and qualifies it with "bit by bit" and "by trial and error." Ishii too says that his prototype was *running* on the SGI machine. But what really convinced me was the fact that this demo is what gave Ishii his leadership role. You don't get that with just some animations, even if they are impressive; that's already part of the job of a 3D designer. You get a leadership role by going *above and beyond.*
 
 Given the time frame of the game's development, Ishii's prototype is likely to be the Christmas Eve 1992 prototype.
 
@@ -379,7 +379,7 @@ The title card says "VF1 PROTOTYPE - Powered by SGI," then fades to another titl
 
 The combined implication of the Engrish-y title cards and the polygon count variance is that this is the earliest footage of the game, the birth of Virtua Fighter, with developers still testing hardware capabilities. And that is somewhat true. It *is* the earliest footage... **of the Saturn port.**
 
-The biggest clue is the characters themselves: Akira is present (in his final black gi instead of his initial white gi form); there's no Shiba or GI or Anego or Aniki or Red/Blue Fighter; Jeffry and Lau have their proper names, instead of the earlier Willie/Tao. This is the final lineup in a game that was making changes to the roster all the way toi the last minute (we'll talk more about that in depth below).
+The biggest clue is the characters themselves: Akira is present (in his final black gi instead of his initial white gi form); there's no Shiba or GI or Anego or Aniki or Red/Blue Fighter; Jeffry and Lau have their proper names, instead of the earlier Willie/Tao. This is the final lineup in a game that was making changes to the roster all the way to the last minute (we'll talk more about that in depth below).
 
 You see, *The Beginning* has the same footage, though presented slightly differently, with a caption explaining that it is a simulation *for the Saturn version.*
 
@@ -392,7 +392,7 @@ Virtua Fighter was a Saturn launch day title. The staff working on the port were
 {{< quote cite="OKAYASU Keiji, *Sega Video Magazine*, 1994 December" >}}
 移植作業もやっぱりオリジナルと同じように張りぼてから作っていって、最初は16ポリゴンくらいしか出さないで、動きの方を中心に作って、動きがある程度見えてから、ポリゴン増やして、キャラクターが。
 ---
-The porting work was done the same way as the original: we built it up from simple mock-ups, at first putting out only about 16 polygons, centred on the motion. Once the motion was more or less visible for the characters we increased the polygons.
+The porting work was done the same way as the original: we built it up from simple mock-ups, at first putting out only about 16 polygons, centered on the motion. Once the motion was more or less visible for the characters we increased the polygons.
 {{< /quote >}}
 
 ![Early Saturn port tests](img/vf_saturn_proto1.png)
@@ -437,7 +437,7 @@ The caption for the video on the CD-ROM dates it to June 10th, 1993. This date i
 
 ![The familiar Adobe "Brush Script" font for the logo had been chosen by this point](img/vf_199306_04.jpg)
 
-The most noticeable difference is the roster. Practically none of the characters here are recognizable, with the exceptions of Kage and Lau who looks pretty close to their final versions already. See the ["Character Evolution"](#character-evolution) section below for a closer look at the characters.
+The most noticeable difference is the roster. Practically none of the characters here are recognizable, with the exceptions of Kage and Lau who look pretty close to their final versions already. See the ["Character Evolution"](#character-evolution) section below for a closer look at the characters.
 
 The other key difference is that the backgrounds are fully rendered 3D, which necessitated a lower polygon count on the characters themselves. There is a desert stage and an oceanside stage. 
 
@@ -459,7 +459,7 @@ Listen closely at the 0:24 mark: Red Fighter launches into the air with a kick a
 
 ### Running in Tournament Mode
 
-Something that is not immediately noticeable about the footage and screenshots from this version is that *the game is playing in a tournament mode.* Look closely at the text beneath the health bars, where the character name would normally go. There appears to be two lines of text, and in some cases in the footage, a third line is added after a K.O. Though the text is unreadable due to the resolution, it appears to change through the scenes and doesn't seem to match the known names of the characters.
+Something that is not immediately noticeable about the footage and screenshots from this version is that *the game is playing in a tournament mode.* Look closely at the text beneath the health bars, where the character name would normally go. There appear to be two lines of text, and in some cases in the footage, a third line is added after a K.O. Though the text is unreadable due to the resolution, it appears to change through the scenes and doesn't seem to match the known names of the characters.
 
 These lines of text appear to be the names of the entrants in a tournament. We have two more screenshots of this version. 
 
@@ -483,11 +483,11 @@ The prototype of the "Tournament Mode" that was being developed at first. In the
 
 This screenshot actually reads "League Battle" at the top, but that's just a tournament mode settled by points. (Spoiler: that graphic is still in the final game's data; we'll discuss it in greater depth in the [Competition Modes](#competition-modes) section below.) We can also see that the "brushed metal" aesthetic was already in use at this point, though it's probably fair to say it was a recent development.
 
-The takeaway here is the names on the left. These are staff nicknames: ISHII is Ishii Seiichi; SHIN is [Kimura Shin](https://segaretro.org/Shin_Kimura), TSUKA4 is likely [Tsukamoto Manabu](https://segaretro.org/Manabu_Tsukamoto); D.K. is Katagiri Daichi; T.MIT is [Mitsuyoshi Takenobu](https://segaretro.org/Takenobu_Mitsuyoshi); and KAKU is [Kaku Tetsuya](https://segaretro.org/Tetsuya_Kaku).
+The takeaway here is the names on the left. These are staff nicknames: ISHII is Ishii Seiichi; SHIN is [Kimura Shin](https://segaretro.org/Shin_Kimura); TSUKA4 is likely [Tsukamoto Manabu](https://segaretro.org/Manabu_Tsukamoto); D.K. is Katagiri Daichi; T.MIT is [Mitsuyoshi Takenobu](https://segaretro.org/Takenobu_Mitsuyoshi); and KAKU is [Kaku Tetsuya](https://segaretro.org/Tetsuya_Kaku).
 
 So it seems that the planned tournament mode allowed players to enter their name and displayed those names during a match. The third line that shows up after a K.O., then, may be the "Next Up" player.
 
-There is a slightly diagonal slash present in the second column for SHIBA and one in the first column for KAKU, likely indicating a draw. Note that one of the screenshots above a round ending in a draw, with what appears to be the Shiba character on the left and possibly Aniki on the right. The names below the health bars are blurry, but the left seem to fit SHIBA. So the League Battle screen above may be the results screen after that round.
+There is a slightly diagonal slash present in the second column for SHIBA and one in the first column for KAKU, likely indicating a draw. Note that one of the screenshots above shows a round ending in a draw, with what appears to be the Shiba character on the left and possibly Aniki on the right. The names below the health bars are blurry, but the left seems to fit SHIBA. So the League Battle screen above may be the results screen after that round.
 
 It also looks like the screenshot from the planning document above has Katagiri fighting Tsukamoto.
 
@@ -513,7 +513,7 @@ The title screen is basically the same as the final version, though it was still
 
 ![](img/vf_199307_04.jpg)
 
-The polygonal backgrounds are gone, but the new backgrouns are not in yet. The clouds background seen here is a placeholder - it's actually the clouds that scroll in the background on the character select screen.
+The polygonal backgrounds are gone, but the new backgrounds are not in yet. The clouds background seen here is a placeholder - it's actually the clouds that scroll in the background on the character select screen.
 
 ![](img/vf_clouds.png)
 
@@ -527,14 +527,14 @@ The public first got to play the game on August 1st, 1993 when its location test
 
 ![from *VF: The Beginning*](img/vf_ikebukuro_loctest2.jpg)
 
-The images above show the original Megalo 50 cabinet with it's "Virtua **Fighters**" signage and a roster missing Akira but with Shiba present. The young man sitting down to play is, according to *The Beginning,* the very first member of the general public to play the game.
+The images above show the original Megalo 50 cabinet with its "Virtua **Fighters**" signage and a roster missing Akira but with Shiba present. The young man sitting down to play is, according to *The Beginning,* the very first member of the general public to play the game.
 
 This is the only image of the game that is confirmed to be from this version. We can see that the INSERT COIN(S) and CREDITS text are using the same font they have been since the June build, which tells us the serif font version that replaced these was a late change. Other than that, there's not much we can judge about what was actually different.
 
 The location test was, to understate it, a huge success.
 
 {{< quote cite="*HARMONY #122 (Sep–Oct 1993), p.3*" >}}
-ョー直前に行われた池袋GIGOでのロケーション・テストでも新記録を樹立。
+ショー直前に行われた池袋GIGOでのロケーション・テストでも新記録を樹立。
 ---
 The location test at Ikebukuro GiGO held just before the show also set a new record.
 {{< /quote >}}
@@ -563,7 +563,7 @@ The location test version is likely very similar to the [AM Show version](#1993-
 
 Later that month, the game received wider exposure at the 31st Amusement Machine Show at the Makuhari Messe convention center in Chiba, Japan, from August 26th to 28th, 1993. The theme of the event that year was "「遊び」が創る21世紀の夢" - that is, "Dreams for the 21st Century That 'Play' Will Create." Typhoon #11 struck the region on the second day, but with a reported 26,000+ attendees, the weather didn't keep people away.
 
-![Sega News, a periodical flyer for operators and resalers, featuring Sega's 1993 AM Show lineup, with "Virtua Fighters" headlining the list.](img/sega_news_am_show_1993.jpg)
+![Sega News, a periodical flyer for operators and resellers, featuring Sega's 1993 AM Show lineup, with "Virtua Fighters" headlining the list.](img/sega_news_am_show_1993.jpg)
 
 Hosted by [JAMMA](https://en.wikipedia.org/wiki/Japan_Amusement_Machine_and_Marketing_Association), this was the largest trade show in Japan for arcade manufacturers. This was where the big companies would show off their best and most promising new titles to wow potential buyers, and Sega always had a massive footprint. Virtua Fighter grabbed the attention of everyone who passed, due in no small part to the massive Super Megalo machines running the game and facing directly along one of the main North-South aisles, right next to one of the main entrances.
 
@@ -587,7 +587,7 @@ It looks like the backgrounds were still in a bit of a transitionary phase. Seve
 
 ![](img/vf_unused_bg_bank2_pkg10_1cd13c.png)
 
-The wide shot above of all the occupied machines as well shows this unused background:
+The wide shot above of all the occupied machines also shows this unused background:
 
 ![](img/vf_unused_bg_bank2_pkg09_1ba380.png)
 
@@ -626,14 +626,14 @@ A release date had not been announced at the show, but the overwhelming positive
 {{< quote cite="SUZUKI Yū, *GAMEST #117,* p.133" >}}
 ショーで発表したとき絶対売れるぞと思っていたんだけど、あそこで個性がないとかさんざんいわれて。やってもらえばわかるのに。あそこで**計画を変更して無理矢理8人の性格づけを始めたんです。**かなり後半に無理がかかったわけですよ。8人やっとの思いで性格づけをした。技も変えたから強さのバランスを取るのも大変だった。ジェフリーとウルフが弱くてね。
 ---
-When we exhibited it at the show I thought it would absolutely sell, but there we got told over and over that it had no individuality. Even though you'd understand if you just played it. At that point **we changed the plan and forced ourselves to start giving the eight characters their own personalities.** A great strain was put on the back end of the schedule. We just barely managed to flesh them out in time. And because we changed the moves as well, balancing their strength was hard too. Jeffry and Wolf ended up weak."
+When we exhibited it at the show I thought it would absolutely sell, but there we got told over and over that it had no individuality. Even though you'd understand if you just played it. At that point **we changed the plan and forced ourselves to start giving the eight characters their own personalities.** A great strain was put on the back end of the schedule. We just barely managed to flesh them out in time. And because we changed the moves as well, balancing their strength was hard too. Jeffry and Wolf ended up weak.
 {{< /quote >}}
 
 I think Suzuki's quote is telling: "we *changed the plan* and *forced ourselves* to give the eight characterization." I've cut-and-pasted his quotes for brevity, but I recommend reading the whole interview in GAMEST #117. He sounds frustrated that with so little time left before release and against his original idea, they now had to "individualize" each character. 
 
 The game became the top priority for AM2. Projects were put on the back burner for existing members and new hires were brought on.
 
-{{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi,* pp.41" >}}
+{{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi,* p.41" >}}
 そこから開発チームの人数が一気に増え、私がモーションの作り方をほかの人へ教えることになりました。しかし、私が納得できるモーションを作れる人は、なかなかいないことが分かったんです。
 ---
 **From then the team suddenly grew,** and I was made to teach others how to make motion. But it turned out there was hardly anyone who could make motion I was satisfied with.
@@ -653,13 +653,13 @@ The complaint was that the characters were not unique enough, so the first decis
 
 ![](img/vf_akira_white.png)
 
-One of the tasks given to the team was to come up with "main character," a face to associate with the game. This resulted in the biggest change: the addition of a new playable character, Akira.
+One of the tasks given to the team was to come up with a "main character," a face to associate with the game. This resulted in the biggest change: the addition of a new playable character, Akira.
 
 At the same time, it was reported that Shiba had brought in the least income at the location test. Instead of being cut, he was renamed to Majido Ab Dul and demoted from being a playable character.
 
 The abandoned US soldier character concept was revived and given a refresh, which introduced Jeffery Buckman to the cast.
 
-And a design competing with Akira for the main character was further evolved into the Ryūshōji Takeru, a kind of "dark" Akira.
+And a design competing with Akira for the main character was further evolved into Ryūshōji Takeru, a kind of "dark" Akira.
 
 ![](img/vf_mid_bosses.png)
 
@@ -680,7 +680,7 @@ We'll look closer at all these characters in the [Character Evolution](#characte
 At the time of the show it was mostly settled, so after that what we wanted was to bring out the balance and the individuality. When we showed it at the show the characters' faces and bodies were different from one another but the moves were the same, so the idea was to differentiate them by means of special moves.
 {{< /quote >}}
 
-The data still looks like that. Each character has a *action table* of 187 slots covering every basic action related to their current status: standing, walking, guarding, getting hit, falling down, getting up, and so on. It also includes simple attacks, like single button punches and kicks. In the final game, 46 of those slots point to the exact same animation for every character, and another 51 are empty for everyone. Only 90 - less than half - actually vary from fighter to fighter. That shared core is what's left of the one moveset everyone used in previous versions.
+The data still looks like that. Each character has an *action table* of 187 slots covering every basic action related to their current status: standing, walking, guarding, getting hit, falling down, getting up, and so on. It also includes simple attacks, like single button punches and kicks. In the final game, 46 of those slots point to the exact same animation for every character, and another 51 are empty for everyone. Only 90 - less than half - actually vary from fighter to fighter. That shared core is what's left of the one moveset everyone used in previous versions.
 
 And that was intentional. For Suzuki (and likely Ishii), the fighters weren't meant to be "characters" in the first place:
 
@@ -692,9 +692,9 @@ If I say what I originally wanted to make: **the Virtua Fighter that exists now 
 
 In other words, the eight fighters were meant to be stand-ins for the player, and the personalities were supposed to wait for a sequel. When the show changed the plan, the sequel's work got pulled forward into the last few months of the first game.
 
-As we [mentioned earlier](#players-not-characters), unlike other fighting games, the VF fighters do not have a per-character stat block with number for speed, power, defense and so on. Health is the same for both players, as defined by the game's difficulty; damage is stored with a move, not with the character who did it. As Ishii said, "the motion itself is the game system and the game balance."
+As we [mentioned earlier](#players-not-characters), unlike other fighting games, the VF fighters do not have a per-character stat block with numbers for speed, power, defense and so on. Health is the same for both players, as defined by the game's difficulty; damage is stored with a move, not with the character who did it. As Ishii said, "the motion itself is the game system and the game balance."
 
-Thus, "characterization" was a matter of special moves layered on top of the (mostly shared) basic actions. In this case, a special move is one that comes from multiple input commands: P+G, P+K+G, 46P, 3P, etc. Each supported input pattern/combo is mapped to a 50 slot *command table,* with each character having their own. Those tables notably uneven.
+Thus, "characterization" was a matter of special moves layered on top of the (mostly shared) basic actions. In this case, a special move is one that comes from multiple input commands: P+G, P+K+G, 46P, 3P, etc. Each supported input pattern/combo is mapped to a 50 slot *command table,* with each character having their own. Those tables are notably uneven.
 
 | Character | Move list | Special moves |
 |---|---|---:|
@@ -791,23 +791,23 @@ Jeffry and Wolf are the two who get the hand-coded throw range boost. We can't s
 
 There are code patches outside of the fighting too. Pai has her own losing pose, which is picked by a hard-coded check rather than her animation table; Stage 8 swaps to Akira's ring if either fighter is Akira; Lau, Jeffry, and Akira each get their own bit of code for specific hair or sash movement.
 
-To be very clear, none of this is wrong or a sign of ineffecient or unskilled programming, but it isn't what you build when you plan for eight distinct characters from the start. It's what happens when you have eight nearly duplicate characters and a countdown measured in weeks to find ways to tell them apart.
+To be very clear, none of this is wrong or a sign of inefficient or unskilled programming, but it isn't what you build when you plan for eight distinct characters from the start. It's what happens when you have eight nearly duplicate characters and a countdown measured in weeks to find ways to tell them apart.
 
 ### The Buchanan Connection
 
-We're going to take a slight detour, because it sets up some important context for this time frame. Let's talk about Jeffery. Not the Autralian fisherman with a shark vendetta, but rather the soldier character cut from the game.
+We're going to take a slight detour, because it sets up some important context for this time frame. Let's talk about Jeffery. Not the Australian fisherman with a shark vendetta, but rather the soldier character cut from the game.
 
 ![](img/gi_jeff.jpg)
 
 {{< quote cite="NAKAJIMA Yasushi, *VF: The Beginning*" >}}
 G.Iですね。このキャラはなんでいなくなっちゃったかというと、これはジェフリーの前身なんですよ。話せば長くなるんですが・・・。以前、**米海兵隊だったジェフリーというデザイナーがセガに入社したんです。彼がマッチョな体格の持ち主で、じゃぁ、ジェフリーをモデルに一体作ろう**、っていうことになったんですが、いろいろあって・・・結局はアッチに落ちつきましたね。
 ---
-That's G.I. As for why this character vanished — he's the predecessor of JEFFRY. It's a long story... **A designer called Jeffery, formerly of the US Marine Corps, joined Sega. He had a macho physique, so it was decided we'd build a body modelled on Jeffery** — but for a variety of reasons... in the end we settled on the other one.
+That's G.I. As for why this character vanished — he's the predecessor of JEFFRY. It's a long story... **A designer called Jeffery, formerly of the US Marine Corps, joined Sega. He had a macho physique, so it was decided we'd build a body modeled on Jeffery** — but for a variety of reasons... in the end we settled on the other one.
 {{< /quote >}}
 
-The designer he is referring to is [Jeffery Buchanan](https://segaretro.org/Jeffery_Buchanan), who joined AM2 in September 1993. His CV on Linkedin indicates he was in the Marine Corps before joining Sega, matching Nakajima's description. Buchanan was a designer/artist on the team, though he does not give details about what exactly he worked on in Virtua Fighter.
+The designer he is referring to is [Jeffery Buchanan](https://segaretro.org/Jeffery_Buchanan), who joined AM2 in September 1993. His CV on LinkedIn indicates he was in the Marine Corps before joining Sega, matching Nakajima's description. Buchanan was a designer/artist on the team, though he does not give details about what exactly he worked on in Virtua Fighter.
 
-Nakajima's statement is slightly incorrect. The picture he's talking about is not G.I., but rather the later Jeffery model. G.I. was in the June 1993 build, as we'll discuss in the later [Character Evolution](#character-evolution) section, but did not survive into the revamped July 1993 build with the near-final roster So when Nakajima says they modeled a character on their image of Jeffery Buchanan, it more likely means they revived the soldier character concept with his arrival and then gave him a new design.
+Nakajima's statement is slightly incorrect. The picture he's talking about is not G.I., but rather the later Jeffery model. G.I. was in the June 1993 build, as we'll discuss in the later [Character Evolution](#character-evolution) section, but did not survive into the revamped July 1993 build with the near-final roster. So when Nakajima says they modeled a character on their image of Jeffery Buchanan, it more likely means they revived the soldier character concept with his arrival and then gave him a new design.
 
 Now, that's just a comment from one staff member which isn't repeated anywhere else, so we have to take it with a couple grains of salt. But consider that the character's full name is *Jeffery Buckman.* That's quite a similarity to the name of Jeffery Buchanan on whom he is said to be based.
 
@@ -819,7 +819,7 @@ And that's important, because it tells us pretty definitively that things like t
 
 As we [discussed above](#initial-design-philosophy) when looking at interviews with Suzuki and Ishii, the original vision for the game seemed to be a refined simplicity, where players squared off with visually distinct but otherwise equally matched characters to determine who was simply more skilled with a joystick. There was no contrived motivation for the characters, no storyline to propel them from stage to stage - it was pure gameplay.
 
-But it seems part of the push to "characterize" after the AM Show included world-building. A storyline was concocted, leaning into the fighting game trope of "a world-wide tournament hosted by shadowy organization."
+But it seems part of the push to "characterize" after the AM Show included world-building. A storyline was concocted, leaning into the fighting game trope of "a world-wide tournament hosted by a shadowy organization."
 
 ![](img/vf_storyline2.jpg)
 
@@ -851,7 +851,7 @@ But it seems part of the push to "characterize" after the AM Show included world
 
 >**About The "Red Scorpion" Secret Society**
 >
->The secret society Red Scorpion is an evil organisation born in the days of the former Soviet Union. Its chief aim is to plunge the world into chaos and rule the whole world from the shadows.
+>The secret society Red Scorpion is an evil organization born in the days of the former Soviet Union. Its chief aim is to plunge the world into chaos and rule the whole world from the shadows.
 >
 >The former leader, Sosariev, was an evil master scientist — so much so that he went as far as building a nuclear submarine. In his later years Sosariev threw himself into research on cyborgs. It is said this was to obtain an ageless, undying body, but he died without seeing it completed. Rumor has it that he got as far as human experiments in agelessness and immortality, but because the result was ultimately incomplete, he entrusted the rest of the research to the scientists under him and put himself into cryogenic sleep.
 >
@@ -861,7 +861,7 @@ But it seems part of the push to "characterize" after the AM Show included world
 
 ![](img/vf_storyline1_en.jpg)
 
-Note that the Russian names are just a guess. We only have the katakana to work from (KORUSUKORU, SOSERIEFU, REKKA, SUKOA, ION) so their proper spellings and the native pronunciations are uncertain.
+Note that the Russian names are just a guess. We only have the katakana to work from (KORUSUKORU, SOSARIEFU, REKKA, SUKOA, ION) so their proper spellings and the native pronunciations are uncertain.
 
 
 {{< quote cite="NAKAJIMA Yasushi, *VF: The Beginning*" >}}
@@ -870,15 +870,15 @@ Note that the Russian names are just a guess. We only have the katakana to work 
 The three Red Scorpion fighters were originally conceived as mid-bosses. But that was a bit of a cliche too, so...
 {{< /quote >}}
 
-The chart shows that those three mid-bosses would be Majido, Takeru and Jeffery Buckman. We'll discuss them further in the [Character Evolution](#character-evolution) section, but it is worth noting that all three of them have character select screen data leftovers, so it seems they would have been unlockable as playabled characters.
+The chart shows that those three mid-bosses would be Majido, Takeru and Jeffery Buckman. We'll discuss them further in the [Character Evolution](#character-evolution) section, but it is worth noting that all three of them have character select screen data leftovers, so it seems they would have been unlockable as playable characters.
 
-In that same panel in *The Beginning,* Nakajima supposes the storyline was dropped because it was clichéd, though his wording is notably non-commital (「うーん、ありがちだったからではないでしょうか。」 - "Yeaaah, maybe it's just because it was such a cliché."). A more pragmatic reason might be that Jeffry B., Takeru, and the Korscol brothers simply wouldn't be ready in time, with balanced gameplay and voice clips and so on. (Majido is the exception, as he was basically finished from the location test period.) The storyline involving them was subsequently dropped.
+In that same panel in *The Beginning,* Nakajima supposes the storyline was dropped because it was clichéd, though his wording is notably noncommittal (「うーん、ありがちだったからではないでしょうか。」 - "Yeaaah, maybe it's just because it was such a cliché."). A more pragmatic reason might be that Jeffery B., Takeru, and the Korscol brothers simply wouldn't be ready in time, with balanced gameplay and voice clips and so on. (Majido is the exception, as he was basically finished from the location test period.) The storyline involving them was subsequently dropped.
 
-Nakajima also commented that this was the Red Scorpion concept is the basis for the later [Judgement 6 storyline](https://virtuafighter.fandom.com/wiki/Judgement_6).
+Nakajima also commented that the Red Scorpion concept is the basis for the later [Judgement 6 storyline](https://virtuafighter.fandom.com/wiki/Judgement_6).
 
 ### Bonus Round Silliness
 
-Among the most jarring materials included in the VF 30th Anniversary collection are these mockup of variations of the "Bonus Stage" - which in Virtua Fighter parlance refers to the final stage, where one normally fights Dural.
+Among the most jarring materials included in the VF 30th Anniversary collection are these mockups of variations of the "Bonus Stage" - which in Virtua Fighter parlance refers to the final stage, where one normally fights Dural.
 
 We know these are from the "final rush" to fill out the game with "character," due to the presence of Jeffery B. and the rename of Willie to Jeffry. Sure, that's not confusing...
 
@@ -901,7 +901,7 @@ Lower image:
 >
 >Give me back my boat!!
 
-I mean, the images speak for themselves. In later games, Jeffry's backstory is fleshed out further: he seems to defeat the one creature that bested him, the eight meter long Satan Shark. The basic concept was around since the first game, it seems, though the use of Jaws as a placeholder is amusing.
+I mean, the images speak for themselves. In later games, Jeffry's backstory is fleshed out further: he seeks to defeat the one creature that bested him, the eight meter long Satan Shark. The basic concept was around since the first game, it seems, though the use of Jaws as a placeholder is amusing.
 
 ![](img/vf_bonus1.jpg)
 
@@ -928,13 +928,13 @@ Lower image:
 >
 > 1st Jacky / 2nd Wolf / 3rd Jeffery
 
-While still being firmly in the realm of "this is just silly," this is also pretty interesting. We have two direct reference to Virtua Racing here: the Bay Bridge stage and the ending. We've also got Jeffery as a character here, though his name is written as JEFFRT for some reason? Once is a type but twice is suspicious. Maybe the decision to rename Willie had happened but the "original" Jeffery was not yet cut, and the JEFFRT is somekind of differentiating spelling...? Or maybe they misread Y as T... twice?
+While still being firmly in the realm of "this is just silly," this is also pretty interesting. We have two direct references to Virtua Racing here: the Bay Bridge stage and the ending. We've also got Jeffery as a character here, though his name is written as JEFFRT for some reason? Once is a typo but twice is suspicious. Maybe the decision to rename Willie had happened but the "original" Jeffery was not yet cut, and the JEFFRT is some kind of differentiating spelling...? Or maybe they misread Y as T... twice?
 
-And at first this seems to reinforce Jeffry's "revised" status as a boss character. He's identified as the one who brainwashed Sara, so facing him in the final round makes sense. But... he's shown in the Player 1 slot, in both screenshots...?
+And at first this seems to reinforce Jeffry's "revised" status as a boss character. He's identified as the one who brainwashed Sarah, so facing him in the final round makes sense. But... he's shown in the Player 1 slot, in both screenshots...?
 
 I understand these are mockups, just ideas thrown at the wall to see if they stick, so we shouldn't give them too much weight, but man, the number of times I said, "what...?"
 
-Now, it's safe to assume these concepts didn't get very far. But there *is* an F-1 car model brought over from Virutua Racing, and all signs point to it being done intentionally and not being an overlooked leftover. We'll discuss that more about the model itself in the [Unused F-1 Car and Abstract Effects](#unused-f-1-car-and-abstract-effects) section below, but was the reason it was added in the first place part of the Jacky/Sarah ending where they get hit by an F-1 car...?
+Now, it's safe to assume these concepts didn't get very far. But there *is* an F-1 car model brought over from Virtua Racing, and all signs point to it being done intentionally and not being an overlooked leftover. We'll say more about the model itself in the [Unused F-1 Car and Abstract Effects](#unused-f-1-car-and-abstract-effects) section below, but was the reason it was added in the first place part of the Jacky/Sarah ending where they get hit by an F-1 car...?
 
 We can only speculate. I can't lie, though, I kind of want to live in a world where Virtua Fighter goes completely off the rails in its last round.
 
@@ -958,7 +958,7 @@ GAMEST: Supposing you make [Virtua Fighter] 2, is there any wish to reflect Toy 
 T: No. If we did it, it would be Toy Mode all the way. I wouldn't want to slip it into what we have now.
 {{< /quote >}}
 
-(Annoyingly, the staff use single letter psuedonyms paired with roles instead of their actual names. E-san is *probably* Ishii Seiichi as the role description most matches what we know he worked on. He likely chose E so as not to be confused with I-san, who is Ikebuchi Toru, the main programmer. T-san may be Tsukamoto Manabu, and as for K-san, well, there are three programmers with a K surname (Kimura, Kobayashi, Kaku), so it's unclear which of the three was present in the interview.)
+(Annoyingly, the staff use single letter pseudonyms paired with roles instead of their actual names. E-san is *probably* Ishii Seiichi as the role description most matches what we know he worked on. He likely chose E so as not to be confused with I-san, who is Ikebuchi Toru, the main programmer. T-san may be Tsukamoto Manabu, and as for K-san, well, there are three programmers with a K surname (Kimura, Kobayashi, Kaku), so it's unclear which of the three was present in the interview.)
 
 Ikebuchi mentions this would happen in a bonus round, which continues with what we saw in the [previous section](#bonus-round-silliness): that the devs considered a "silly" take on the game for the final bonus round.
 
@@ -968,9 +968,9 @@ But as it turns out...
 
 {{< youtube wM1pyELRpjI >}}
 
-The is `FUKUOKA.MOV` from, once again, *VF: The Beginning.* It is a brief clip of the video Sega had playing for their "How a 3D Real-Time CG Game Gets Made" exhibition at the Manga Media World '95 exhibition in Fukuoka on August 12th, 1995. It features brief animations of various characters fighting. Akira is present, so we know this comes from late in the development timeline.
+This is `FUKUOKA.MOV` from, once again, *VF: The Beginning.* It is a brief clip of the video Sega had playing for their "How a 3D Real-Time CG Game Gets Made" exhibition at Manga Media World '95 in Fukuoka on August 12th, 1995. It features brief animations of various characters fighting. Akira is present, so we know this comes from late in the development timeline.
 
-The characters cross fade into each other and posed skeletons are shown, perhaps highlighting that animations can be applied to any character model with the same armature. But watch the fade at 0:30 and again at 0:44 we see colorful non-human characters fighting, apparently made of circles and hearts.
+The characters cross fade into each other and posed skeletons are shown, perhaps highlighting that animations can be applied to any character model with the same armature. But watch the fade at 0:30 and again at 0:44, and we see colorful non-human characters fighting, apparently made of circles and hearts.
 
 {{< youtube RiNxIBJFBCo >}}
 
@@ -978,7 +978,7 @@ Luckily, those same clips were re-used in part on the *VF 10th Anniversary: Memo
 
 The characters appearing in the video are all from the final roster, so we know this was part of that late, post-AM Show development period.
 
-There are no sign of these models in the data, but my feeling is that they never really made it past this demo phase.
+There is no sign of these models in the data, but my feeling is that they never really made it past this demo phase.
 
 In any case, because the characters are so simple, we can attempt to reconstruct them with a fair degree of accuracy:
 
@@ -990,7 +990,7 @@ They're not perfect, but I think this gives a pretty good idea of what they look
 
 ### Other Last Minute Changes
 
-One of the more notable last minute changes were the default colors for Akira and Jacky. In the final game, Akira's gi is black, with the alternate color being white. Jacky's default is a brownish red with the alternate being black. When asked about the reason for this:
+One of the more notable last minute changes was the default colors for Akira and Jacky. In the final game, Akira's gi is black, with the alternate color being white. Jacky's default is a brownish red with the alternate being black. When asked about the reason for this:
 
 {{< quote cite="NAKAJIMA Yasushi, *VF: The Beginning*" >}}
 そりゃもう、黒の方がカッコイイからです。アキラは黒でいこう!って、リリース直前に決まりまして。
@@ -1006,7 +1006,7 @@ As a result of this late change, there are many materials from the time of the g
 
 While the designers were coming up with cliched storylines and shark fights and characters made of abstract shapes, the programmers and testers were working hard to get the game as balanced as it could be. This likely took most of their focus and time, and rightly so, because if the core gameplay is broken, you don't have a game to sell.
 
-I think with the end of the year looming and upper manegement no doubt pushing them to get the game shipped and sold while it was still hot, the team realized they would not have time to work on the *six* additional characters (Jeffery B., Takeru, Majido, and the three Korscol brothers) that would also need their own special moves and balancing.
+I think with the end of the year looming and upper management no doubt pushing them to get the game shipped and sold while it was still hot, the team realized they would not have time to work on the *six* additional characters (Jeffery B., Takeru, Majido, and the three Korscol brothers) that would also need their own special moves and balancing.
 
 The choice was made to keep Virtua Fighter to the eight main characters, with only single player and versus modes. This was, in my opinion, the correct choice in the end. The original vision for the game, after all, was simplicity: a battle to determine who was more skilled at controlling their avatar on the screen, not who had the stronger character.
 
@@ -1020,19 +1020,19 @@ The game released to the public in early December 1993:
 It became this period's most watched product. It went in gradually from Sega's own locations, and by about mid-December could be seen at other operators' locations too. Even so, units are still scarce, with talk of a "wait of several months"…
 {{< /quote >}}
 
-Many operators were hesitant to spend the money and space on the hefty Super Megalo the game was released on, but as the Astro City version was released early in 1994, the game begins to appear in more locations. And the rest, as they say, is history...
+Many operators were hesitant to spend the money and space on the hefty Super Megalo the game was released on, but as the Astro City version was released early in 1994, the game began to appear in more locations. And the rest, as they say, is history...
 
 # Character Evolution
 
 Now that we have gone through the evolution of the game as a whole, let's look at how the individual characters changed over time.
 
-There are many images of early 3D character models, but they are often presented with questionable and even contradictory notes about how they were used and when they appeared in the development timeline. Here we will look at all the major characters that have appeared through development and how they evolved or went exinct.
+There are many images of early 3D character models, but they are often presented with questionable and even contradictory notes about how they were used and when they appeared in the development timeline. Here we will look at all the major characters that have appeared through development and how they evolved or went extinct.
 
 ## Sketches
 
-There are dozens of hand-drawn pre-production sketches of character designs along with interesting notes, but there's a few too many for us to get into here. We're going to focus primarily on the evolution of the 3D models in particular, refering back to the 2D artwork only when it provides some context.
+There are dozens of hand-drawn pre-production sketches of character designs along with interesting notes, but there's a few too many for us to get into here. We're going to focus primarily on the evolution of the 3D models in particular, referring back to the 2D artwork only when it provides some context.
 
-I highly recommend those who are interested in the earliest sketches and designs of the characters to check out the [VF5 30th Anniversary Edition](https://store.steampowered.com/app/3112260/_Virtua_Fighter_5_REVO_World_Stage/) which has bonus content including a PDF with all sorts of planning materials. There are additional pieces of art not covered there in the *VF: The Beginning* CD-ROM, if you can get a copy of it, and in *Virtua Fighter Maniax.*
+I highly recommend that those who are interested in the earliest sketches and designs of the characters check out the [VF5 30th Anniversary Edition](https://store.steampowered.com/app/3112260/_Virtua_Fighter_5_REVO_World_Stage/) which has bonus content including a PDF with all sorts of planning materials. There are additional pieces of art not covered there in the *VF: The Beginning* CD-ROM, if you can get a copy of it, and in *Virtua Fighter Maniax.*
 
 ## A Character Prototype in Virtua Racing?
 
@@ -1046,7 +1046,7 @@ There is actually a significant number of unused human models in Virtua Racing t
 
 ## Red and Blue
 
-The two earliest charcaters were Red and Blue, first appearing in that December 1992 milestone. The initial models were essentially a loosely connected collection of boxes, but the they were refined for future builds. We see them next in the June 1993 footage. We have a high resolution picture of Red this time, but not Blue:
+The two earliest characters were Red and Blue, first appearing in that December 1992 milestone. The initial models were essentially a loosely connected collection of boxes, but they were refined for future builds. We see them next in the June 1993 footage. We have a high resolution picture of Red this time, but not Blue:
 
 ![](img/vf_red_model2.jpg)
 
@@ -1072,13 +1072,13 @@ Aniki and Anego are another "generic pair" like Red and Blue: Aniki means "older
 
 ![](img/vf_aniki_199306.jpg)
 
-We do not have a clear picture of the Aniki. He appears in the June 1993 footage with a tank top, jeans, red shoes and possibly a flat top. He's actually pretty easy to mix up with G.I. at first glance.
+We do not have a clear picture of Aniki. He appears in the June 1993 footage with a tank top, jeans, red shoes and possibly a flat top. He's actually pretty easy to mix up with G.I. at first glance.
 
 The only labeled image we have is this one from a planning document:
 
 ![from *VF: The Beginning*](img/vf_devdoc_tournament.png)
 
-There is also this test model which bears a strong resemblence to Aniki and may be an evolution of his design:
+There is also this test model which bears a strong resemblance to Aniki and may be an evolution of his design:
 
 ![](img/vf_aniki_model.jpg)
 
@@ -1118,7 +1118,7 @@ He disappeared with the arrival of the July 1993 build when the newer, "near fin
 
 ![](img/vf_1993new_jeff.jpg)
 
-However, in the post-AM Show scramble, the American Soldier concept was revived. (We discussed this in more details in [The Buchanan Connection](#the-buchanan-connection) section above.)
+However, in the post-AM Show scramble, the American Soldier concept was revived. (We discussed this in more detail in [The Buchanan Connection](#the-buchanan-connection) section above.)
 
 His character model had an update and he was put into the game as Jeffery Buckman:
 
@@ -1126,7 +1126,7 @@ His character model had an update and he was put into the game as Jeffery Buckma
 
 {{< video "video/vf_botsu_jeffery_set2.mp4" loop >}}
 
-Along with Majido and Takeru, he was set up as one of he "bad guys," a mid-boss for the one player game. Though like those other two, he has a full profile card, so it's possible he would ahve been unlockable or accessible behind an input code.
+Along with Majido and Takeru, he was set up as one of the "bad guys," a mid-boss for the one player game. Though like those other two, he has a full profile card, so it's possible he would have been unlockable or accessible behind an input code.
 
 ![](img/vf_profile_buckman.png)
 
@@ -1136,11 +1136,11 @@ Despite the revival, he was cut again soon after, with his model and graphics st
 
 ![](img/vf_shiba_199306.jpg)
 
-Shiba was a stereotypical Arabian character, first appearing in the June 1993 build. There he had long white trousers, a long sleeve shrt, and a light green sort of vest. He wears a head scarf and babouche shoes with raised, pointed toes.
+Shiba was a stereotypical Arabian character, first appearing in the June 1993 build. There he had long white trousers, a long sleeve shirt, and a light green sort of vest. He wears a head scarf and babouche shoes with raised, pointed toes.
 
 ![](img/vf_shiba_test_model.jpg)
 
-That design carried over somewhat into a later, transitional test model, but this was replaced with the design first used in July 1993 build.
+That design carried over somewhat into a later, transitional test model, but this was replaced with the design first used in the July 1993 build.
 
 In the last stages of development, he was demoted from a playable character to a mid-boss, but was ultimately removed from the final game. His model remains in the game, as well as his voice clips from his time as a main fighter.
 
@@ -1154,9 +1154,9 @@ And like the other last-minute cut mid-boss characters, he has a full profile, s
 
 ## Takeru
 
-Of the three "new" mid-boss characters introduced near the end of development, one was a redesign of an earlier character and one was an already existing charcter who was demoted. Only the third, Takeru, was truly new.
+Of the three "new" mid-boss characters introduced near the end of development, one was a redesign of an earlier character and one was an already existing character who was demoted. Only the third, Takeru, was truly new.
 
-Takeru likely evolved from the Kenji, a design proposal that specifically called him a "main character type."
+Takeru likely evolved from Kenji, a design proposal that specifically called him a "main character type."
 
 ![](img/vf_1993new_kenji.jpg)
 
@@ -1179,7 +1179,7 @@ When the main character became Akira, however, Kenji was reworked into a dark ri
 >グレーシー柔術
 >Gracie jiu-jitsu
 
-It seems they couldn't decide on a fighting style at first, but eventually settled on his own original "evil" version of Hakkyokuen called Hassatsuken.
+It seems they couldn't decide on a fighting style at first, but eventually settled on his own original "evil" version of Hakkyokuken called Hassatsuken.
 
 {{< quote cite="*Sega Saturn Magazine,* 1995 November, p.186" >}}
 【龍昇寺 猛】最後まで晶と主役の座を争ったが、アーケード投入１～２カ月前には左下のマジト、ジェフリーとともに中ボス「赤蠍３闘士」として残っていた。この時の設定は晶の兄弟子で、邪心を持ったため破門され、自ら「八殺拳」を編み出したというものであった。
@@ -1217,7 +1217,7 @@ And from later in that same video, the brief jump and punch example of what must
 
 ![](img/vf_early_jacky3.jpg)
 
-But the first time we see Jacky in the context of the game is from those series of renders that look to be improvements on the June 1993 characters, but before the "near final" roster of the July 1993 build. With the black boots, white bracers on his wrists, and a bodysuit with suspenders, his final design is almost in place. The exposed chest and suspender-based bodysuit may have been inherited from the earlier version of Blue fighter, the one seen in the June 1993 footage.
+But the first time we see Jacky in the context of the game is from that series of renders that look to be improvements on the June 1993 characters, but before the "near final" roster of the July 1993 build. With the black boots, white bracers on his wrists, and a bodysuit with suspenders, his final design is almost in place. The exposed chest and suspender-based bodysuit may have been inherited from the earlier version of Blue fighter, the one seen in the June 1993 footage.
 
 ![](img/vf_early_jacky4.jpg)
 
@@ -1229,7 +1229,7 @@ Though Sarah is associated with Anego in some texts, I would argue that only hol
 
 ![](img/vf_sara_early1.jpg)
 
-That said there is one render which acts as a sort of "missing link" between the two. Here we can see the shift to the black body suit and the blond ponytail, but the face of the refined Anego model with the distinctly round and green eyes.
+That said there is one render which acts as a sort of "missing link" between the two. Here we can see the shift to the black body suit and the blond ponytail, but with the face of the refined Anego model with the distinctly round and green eyes.
 
 The spelling of her name varies in a couple places, going from Sara to Sarah, but this is almost certainly more to do with non-native English speakers being unsure of the more common spelling with its silent H.
 
@@ -1259,7 +1259,7 @@ The resemblance is notable, to say the least. It's easy to see why the name was 
 
 ## Pai
 
-There wasn't much evolution with Pai. She first appeared as part of the "near final" roster of the July 1993 and never saw significant changes after that.
+There wasn't much evolution with Pai. She first appeared as part of the "near final" roster of the July 1993 build and never saw significant changes after that.
 
 ![](img/vf_early_pai1.jpg)
 
@@ -1276,12 +1276,12 @@ Alas, without a brand name, finding who that model was is likely impossible.
 {{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi*, p.44" >}}
 ジェフリーは当初はウィリーという名前でした。格闘技に詳しい方ならお分かりかと思いますが、“熊殺し”と呼ばれた（空手家の）ウィリー・ウィリアムスから来ています。
 ---
-Jeffry was originally named Willie. Anyone who knows martial arts will get it: it comes from Willy Williams, the karateka known as 'the Bear Killer.'
+Jeffry was originally named Willie. Anyone who knows martial arts will get it: it comes from Willie Williams, the karateka known as 'the Bear Killer.'
 {{< /quote >}}
 
-But why was he called the Bear Kiler? Let me just look that up... HOLY %@#@!!
+But why was he called the Bear Killer? Let me just look that up... HOLY %@#@!!
 
-{{ youtube wCZGbUkabd4 48 }}
+{{< youtube wCZGbUkabd4 48 >}}
 
 I guess Jeffry's vendetta against the Satan Shark is an extrapolation of Williams' bear fight...?
 
@@ -1306,7 +1306,7 @@ For the final release, he was renamed to Kagemaru, shortened to Kage (Shadow) in
 {{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi*, p.44" >}}
 ウルフは当時新人だったデザイナーが一晩で考えてきた5案の中から採用しました。
 ---
-**Wolf was picked from five proposals that a then-new designer came up with overnight.**"
+**Wolf was picked from five proposals that a then-new designer came up with overnight.**
 {{< /quote >}}
 
 ![](img/vf_early_wolf1.jpg)
@@ -1315,7 +1315,7 @@ Wolf is another character who changed little from his first appearance in the Ju
 
 ## Yamato / Akira
 
-It seems the search for the "main character" in the post-AM Show overhaul was narrowed down to two designs. Kenji, who we discussed above in the [Takeru](#takeru) section, and Yamato, a judo practitioner.
+It seems the search for the "main character" in the post-AM Show overhaul was narrowed down to two designs: Kenji, who we discussed above in the [Takeru](#takeru) section, and Yamato, a judo practitioner.
 
 ![](img/vf_1993new_yamato.png)
 
@@ -1370,11 +1370,11 @@ The ranking screen has gold colored headers, matching the character select scree
 
 ![](img/vf_ranking.png)
 
-But the actual text in the listing is a jarring, simple yellow font. It seems that may not have been the case originally
+But the actual text in the listing is a jarring, simple yellow font. It seems that may not have been the case originally.
 
 ![](img/name_plates.png)
 
-There is whole set of character names that go unused, apparently intended for the ranking screen. But when the last minute renames for Tao and Willie came down, they apparently did not have time to make new graphics for them. Thus a dynamic font was chosen.
+There is a whole set of character names that go unused, apparently intended for the ranking screen. But when the last minute renames for Tao and Willie came down, they apparently did not have time to make new graphics for them. Thus a dynamic font was chosen.
 
 There is also a whole set of similar gold colored, serif font ordinals that go unused:
 
@@ -1390,7 +1390,7 @@ The names that appear under the health bar during gameplay are preset graphics:
 
 ![](img/hud_name_plates.png)
 
-As elsewhere, the gang's all here, including the cut characters. But wait, about the renamed Lau (Tao) and Jeffry (Willie)?
+As elsewhere, the gang's all here, including the cut characters. But wait, what about the renamed Lau (Tao) and Jeffry (Willie)?
 
 Well, there is actually a full glyph set for this text:
 
@@ -1412,7 +1412,7 @@ The two previous examples feel like they were compromises and quick fixes, somet
 
 But the character select screen, with the character name in a big font and a full bio below it, had real attention paid to it.
 
-Likely to save on video memory, there is one gold background for the P1 and P2 side where the profile card goes, with the profile text itself (transparent and anti-aliased). We've manually composited the example below for readability.
+Likely to save on video memory, there is one gold background for the P1 and P2 side where the profile card goes, with the profile text itself (transparent and anti-aliased) layered on tope. We've manually composited the example below for readability.
 
 First let's look at the profile for Lau:
 
@@ -1472,7 +1472,7 @@ And while it is indeed unused in normal gameplay, it is actually used by some un
 
 ![](img/vf_tournament_select_dan.png)
 
-Both sets of labels are definetly from a period before the "near final" roster. But there are 12 slots - which would be the final count of characters in that final phase (the main 8 plus Majido, Jeffery B., Takeru and Dural). So perhaps the repeating names were placeholders.
+Both sets of labels are definitely from a period before the "near final" roster. But there are 12 slots - which would be the final count of characters in that final phase (the main 8 plus Majido, Jeffery B., Takeru and Dural). So perhaps the repeating names were placeholders.
 
 The names themselves are a mess: Jackie instead of Jacky, Willy instead of Willie, Sara instead of Sarah, and -- wait a minute, who the hell is DAN?
 
@@ -1515,7 +1515,7 @@ Wait, announcer commentary?? Yup! We'll discuss that in [greater depth later](#a
 
 Removing the start stage as an option is understandable and expected, but I have no idea why they removed Replays and the announcer as toggle options...
 
-There were at least two *more* entries on this page (or somewhere in the game config menu). Among the other sets of "possible value" strings for the options, we have two sets unused pointer tables and strings.
+There were at least two *more* entries on this page (or somewhere in the game config menu). Among the other sets of "possible value" strings for the options, we have two sets of unused pointer tables and strings.
 
 The first is at `0xFCD150`:
 
@@ -1541,13 +1541,13 @@ SELECT2
 
 This one is a bit more mysterious: REAL, TOY, and SELECT.
 
-We discussed the proposed ["toy mode"](#toy-mode) earlier, and "toy" is such a distinct word that it's hard to imagine these options could be associated with anything *but* that. In the interview discussing toy mode, programmer "K" specificlaly used the word "real" to describe the opposite of Toy Mode. Perhaps this was the switch: set player 1 or 2 as Real(istic), as a Toy, or let the player Select.
+We discussed the proposed ["toy mode"](#toy-mode) earlier, and "toy" is such a distinct word that it's hard to imagine these options could be associated with anything *but* that. In the interview discussing toy mode, programmer "K" specifically used the word "real" to describe the opposite of Toy Mode. Perhaps this was the switch: set player 1 or 2 as Real(istic), as a Toy, or let the player Select.
 
 But as we said earlier, there's no sign of anything toy related in the final data, and these strings are unreferenced, so all we can do is guess.
 
 ## Technical
 
-The game configuration is stored in a block of 128 bytes within NVRAM, beginnig at `0x40FF00`. It is partitioned into 8 groups of 16 bytes each, with entries added sequentially to each group and the tail kept unused, probably for adding related settings later. In other words, the game config data does not run together in a continuous block, but has gaps at the end of groups that do not fully fill out the 16 byte line.
+The game configuration is stored in a block of 128 bytes within NVRAM, beginning at `0x40FF00`. It is partitioned into 8 groups of 16 bytes each, with entries added sequentially to each group and the tail kept unused, probably for adding related settings later. In other words, the game config data does not run together in a continuous block, but has gaps at the end of groups that do not fully fill out the 16 byte line.
 
 The map of which menu option is stored at which offset in this block is defined at `0xFCCFDC`. It is a seven entry array, one for each of the configurable options on the Game Assignment page. Four of those seven are in the 0x30 group: 0x30 (Match Count 1P), 0x31 (Match Count VS), 0x37 (Enable Continue), and 0x3A (Enable Attract Mode Sound). With 0x3A as the upper bound, we are missing 0x32 to 0x36, then 0x38 and 0x39. That's seven config bytes unaccounted for.
 
@@ -1559,7 +1559,7 @@ What about the other two, the Stage Width and Max Health settings? Though they d
 
 That leaves two bytes in the 0x30 row: 0x38 for the [roster select](#multiple-rosters) and 0x34 for the [competition mode](#competition-modes), both of which will be discussed in depth later.
 
-So our Game Configuration bytes in the 0x30 row looks like this:
+So our Game Configuration bytes in the 0x30 row look like this:
 
 |NVRAM offset|Description|Default Value|Notes|
 |---|---|---|---|
@@ -1575,11 +1575,11 @@ So our Game Configuration bytes in the 0x30 row looks like this:
 |0x39|START ROUND|01|Option removed|
 |0x3A|ADVERTISE SOUND|01||
 
-There isn't a simple eay to restore the entries to the Game Assignment menu; it would require changes in several locations for something would ultimately just be a visual fix. It's much simpler to just set the values directly in NVRAM.
+There isn't a simple way to restore the entries to the Game Assignment menu; it would require changes in several locations for something that would ultimately just be a visual fix. It's much simpler to just set the values directly in NVRAM.
 
 A caveat though: the config block of NVRAM is verified on startup with a CRC16 checksum of the settings. This means if you want the settings to persist, you will need to go to the test menu, then Game Assignment, set the cheat, then go to Exit. This will apply your NVRAM setting with a properly calculated checksum. If you want to reset to the default setting after you've previously changed it and saved it, do the same process but toggle the cheat on then back off while on the Game Assignment screen to force the value to update, then Exit to save.
 
-A second, related caveat: while the program reads the replay and round start settings directly from NVRAM and thus can be changed with a cheat as the game runs, the VOICE option is instead read once at startup, which sets a gameplay flag that is used as the actual check for whether to use the announcer voice or not. This means the only way to enable the VOICE setting "properly" is to the NVRAM save routine as detailed in the previous paragraph, so that the CRC check passes on startup. The workaround is to set that gameplay flag directly at runtime, which bypasses the NVRAM setting directly. Either has the same result but the "direct" method is faster, especially if you just want to test it.
+A second, related caveat: while the program reads the replay and round start settings directly from NVRAM and thus can be changed with a cheat as the game runs, the VOICE option is instead read once at startup, which sets a gameplay flag that is used as the actual check for whether to use the announcer voice or not. This means the only way to enable the VOICE setting "properly" is to use the NVRAM save routine as detailed in the previous paragraph, so that the CRC check passes on startup. The workaround is to set that gameplay flag directly at runtime, which bypasses the NVRAM setting directly. Either has the same result but the "direct" method is faster, especially if you just want to test it.
 
 
 ```xml
@@ -1663,13 +1663,13 @@ There is no code in the game that ever sets the two enable bits, so it's unclear
 
 The other, more intractable blocker for the debug tools is the fact that all of their calling sites have been removed. That is always a bummer, as it means we can't know for sure where and when they would have been used. (Say it with me: "No reference, no context.")
 
-Well, we're in a bit of luck here. All of these debug hese tools only make sense if they run during real-time gameplay. So we need to call them from somewhere that only runs during gameplay.
+Well, we're in a bit of luck here. All of these debug tools only make sense if they run during real-time gameplay. So we need to call them from somewhere that only runs during gameplay.
 
 Remember those task names from the [previous section](#task-names)? The task called `ParmD` is responsible for drawing the health bars, the win markers, and the timer, as well as some other current-state bookkeeping. The full meaning of the task is likely "Parameter Display," and since it only runs during a round, that's a perfect place to hook in calls to the debug tools.
 
 The master cheat below diverts the call at the end of the task code to unused ROM space at `0xFFDF00`. There we build a dispatcher with "slots" filled by default with NOPs that can be selectively replaced with individual calls to the debug tool with other cheats. This means you can run any combination of the tools at once, and with the master switch on but no tools enabled, the game behaves exactly as normal.
 
-**tl;dr: Make sure this cheat one on first before using any of the other cheats below!**
+**tl;dr: Make sure this cheat is on first before using any of the other cheats below!**
 
 ```xml
   <cheat desc="Debug: MASTER SWITCH - enable this first">
@@ -1890,7 +1890,7 @@ The pause controller code starts at `0xFCFEEE`. It uses six (0x00, and 0x1B to 0
 
 Bits 0x1E and 0x1C are both runtime status bits. Bit 0x1B makes the input code compare button presses against the last game tick rather than the last video frame, so a button held through several paused frames doesn't register as several presses. That's a "quality of life" detail that indicates the system was probably used often. 
 
-Most of the implementation is there. What's missing is the code that actually stops the game while bit 0x1D, the "hold this frame" flag, is set. The pause Can you controller sets it on every paused frame and clears it for exactly one frame when you step, so whatever read it was the thing that froze the game.
+Most of the implementation is there. What's missing is the code that actually stops the game while bit 0x1D, the "hold this frame" flag, is set. The pause controller sets it on every paused frame and clears it for exactly one frame when you step, so whatever read it was the thing that froze the game.
 
 That's not something that can be restored easily. It would require changes in several places, and at that point, I wouldn't be comfortable calling it a restoration.
 
@@ -2044,9 +2044,9 @@ Such tournaments are usually visualized as a horizontal "tree," with each branch
 
 ![](img/vf_devdoc_tournament_ingame.png)
 
-Here we can see a mockup of their plan for the bracket screen. And in the second image we can also see that a bracket "minimap" during gameplay, though this is a composite over the actual screenshot and not something on the actual screen.
+Here we can see a mockup of their plan for the bracket screen. And in the second image we can also see a bracket "minimap" during gameplay, though this is a composite over the actual screenshot and not something on the actual screen.
 
-But more importantly, we can see how it was actually implemented is this shot from the AM (JAMMA) Show in August 1993, also taken from *The Beginning*:
+But more importantly, we can see how it was actually implemented in this shot from the AM (JAMMA) Show in August 1993, also taken from *The Beginning*:
 
 ![](img/vf_am1993_tournament.png)
 
@@ -2070,7 +2070,7 @@ Either way, he looks like he's having a great time.
 
 This is MITSUYOSHI Takenobu, a member of AM2's sound team who is now best known as the voice behind *DAY-TOOO-NAAA*, hosting a tournament. Though the image is low resolution and dithered to oblivion, we can see a bracket, a character name list, character head icons (with Majido and no Akira), a banner at the top, and the brushed-metal blue background reading *Virtua Fighters*.
 
-(Per the commentary on the image, this is actually from the *barcode* tournament, but as we'll discuss when we get to [that section](#the-am-show-barcode-tournament), the bracket and progression was very likely to be the same. And a secondary note to anyone going to the *VF: The Beginning* source: the captions for this image and for others in this range indicate the images are from "AOU Show '93." This is a mistake: this is the 1993 JAMMA (AM) Show. The AOU Show took place in earlier, in Spring, and Virtua Fighter was not even announced at that point.)
+(Per the commentary on the image, this is actually from the *barcode* tournament, but as we'll discuss when we get to [that section](#the-am-show-barcode-tournament), the bracket and progression were very likely the same. And a secondary note to anyone going to the *VF: The Beginning* source: the captions for this image and for others in this range indicate the images are from "AOU Show '93." This is a mistake: this is the 1993 JAMMA (AM) Show. The AOU Show took place earlier, in Spring, and Virtua Fighter was not even announced at that point.)
 
 So clearly this mode was complete enough to be actually used. Yet by the time the game came out three months later, it had been removed.
 
@@ -2086,7 +2086,7 @@ And in ROMX at `0x2D8A48` and `0x2D8A54` we have these two single quad polygons.
 
 ![](img/vf_2d8a3c_tournament_maybe_ball.png)
 
-Immediately before the bracket line quads we have this simple sphere with a base color identical to the red line in the bracket. If it were rendered without any lighting, it would appear as a flat red circle, exactly matching the color of the red line. It doesn't appear the photo we have, but its color and adjacency to the line polygons hints that it may have been part of the Tournament mode in some way.
+Immediately before the bracket line quads we have this simple sphere with a base color identical to the red line in the bracket. If it were rendered without any lighting, it would appear as a flat red circle, exactly matching the color of the red line. It doesn't appear in the photo we have, but its color and adjacency to the line polygons hints that it may have been part of the Tournament mode in some way.
 
 The heads themselves are a bit interesting. At first I thought they were the "single piece" heads, but that doesn't seem to be the case. Note that Pai seems to have her hat but does not have her braids, just as she appears in the standard character select.
 
@@ -2114,7 +2114,7 @@ As with Tournament mode, the banner at the top of the screen is still present in
 
 Which means it should be relatively simple to recreate this screen as we did with the Tournament bracket. The only problem is the font shown in the image is not present in the final game's data. Namely, the "A" is a straight angle from top to bottom, while all the fonts in the final game have the A straighten out vertically about halfway down.
 
-There's also the horizontal slash appearing in the chart on the SHIBA and KAKU rounds, indicating they were at a draw. That symbol is not present anywhere in the final either.
+There's also the somewhat diagonal slash appearing in the chart on the SHIBA and KAKU rounds, indicating they were at a draw. That symbol is not present anywhere in the final either.
 
 Well, let's try our best. One of the fonts that looks good here is an unused one in Bank 2 at `0x1A239C` (even though it's yellow):
 
@@ -2184,11 +2184,11 @@ The character select runs as a set of tasks. The screen driver is the `SelDs` ta
 - modes 1 (Tournament) and 2 (League) jump to their own unique character select screen (at `0xFCE360`)
 - mode 3 (Barcode Tournament) had its functionality removed: it branches to a lone `rsr` instruction (at `0xFCE533`)
 
-The two instances of the per-player task, `Slct` (at `0xFCEACE`), makes the same kind of split: modes 0 and 3 get the standard select code, while modes 1 and 2 jump to a unique handler at `0xFCEFF4`, which gives player 1 and player 2 the first and last of the eight panel colors. So modes 1 (Tournament) and 2 (League) work identically for their character select. Mode 3 (Barcode Tournament) is a bit more broken, but we'll discuss that in the [Barcode Battle](#barcode-battle) section below.
+The two instances of the per-player task, `Slct` (at `0xFCEACE`), make the same kind of split: modes 0 and 3 get the standard select code, while modes 1 and 2 jump to a unique handler at `0xFCEFF4`, which gives player 1 and player 2 the first and last of the eight panel colors. So modes 1 (Tournament) and 2 (League) work identically for their character select. Mode 3 (Barcode Tournament) is a bit more broken, but we'll discuss that in the [Barcode Battle](#barcode-battle) section below.
 
-If you were to force the competition mode to anything besides mode 0 and then enter the character select, you would be met with a screen full of broken graphics. This is because the graphics for the standard character select (package 3) is hardcoded by default. The panel, cell and name plate drawing functions all reference package 4's tiles instead. The wrong package getting loaded is why the screen is a garbled mess when you force the mode on.
+If you were to force the competition mode to anything besides mode 0 and then enter the character select, you would be met with a screen full of broken graphics. This is because the graphics for the standard character select (package 3) are hardcoded by default. The panel, cell and name plate drawing functions all reference package 4's tiles instead. The wrong package getting loaded is why the screen is a garbled mess when you force the mode on.
 
-At `0xFE0FD6`, at the very end of the character select screen setup, there's a test for "any competition mode?" whose branch target is the very next instruction. Whatever code lived behind those branches was removed, and the tests were left in place. This area is also where the graphics actually get loaded, so it's quite possible the package 4 load was what the empty branch at `0xFE0FD6` originally did.
+At `0xFE0FD6`, at the very end of the character select screen setup, there's a test for "any competition mode?" whose branch target is the very next instruction. Whatever code lived behind that branch was removed, with the test left in place. This area is also where the graphics actually get loaded, so it's quite possible the package 4 load was what the empty branch at `0xFE0FD6` originally did.
 
 Only one routine has a genuinely bad pointer. `competition_select__draw_countdown` (`0xFCF0E0`) draws the two digits of the entry countdown (`締切まで __ 秒`, "__ seconds until closing") using digit record `0x1C1DCD` at tile base `0x1900`. That is the large digit sheet from package 1, which the shipped game uses. Package 4 has its own smaller digit sheet at tile `0x1800`, already used on the same screen for the numbers in `PLAYER 1` and `PLAYER 2` (record `0x1D45FD`). With package 4 loaded, the countdown draws garbage until it's pointed at that sheet.
 
@@ -2248,7 +2248,7 @@ One of the most unique features planned for Virtua Fighter was the inclusion of 
 
 ![](img/barcode_battler.jpg)
 
-But it was also a game of imagination. Aside from an array of original RPG-style wizard and warriors themed cards, there were many tie-ups with other brands and IPs that were popular with young boys, so you could finally settle who would win in a fight, Doraemon or Mario. But the official cards were not necessary to actually play the "game." The reader was compatibile with any standard Japanese consumer product barcode. A candy wrapper or a soda bottle could be a powerful warrior or weapon. The search to find the very best barcodes enthralled kids around Japan, and the toy was a tremendous success.
+But it was also a game of imagination. Aside from an array of original RPG-style wizard- and warrior-themed cards, there were many tie-ups with other brands and IPs that were popular with young boys, so you could finally settle who would win in a fight, Doraemon or Mario. But the official cards were not necessary to actually play the "game." The reader was compatible with any standard Japanese consumer product barcode. A candy wrapper or a soda bottle could be a powerful warrior or weapon. The search to find the very best barcodes enthralled kids around Japan, and the toy was a tremendous success.
 
 With Barcode Battle mania in full swing as development of Virtua Fighter began, it's not totally surprising that they decided to integrate that mechanic into the game.
 
@@ -2262,7 +2262,7 @@ However, the development team had pointed out on more than a few occasions that 
 Still, whipping a hot new trend straight into the game does feel very AM2, doesn't it?
 {{< /quote >}}
 
-The idea was that a barcode could be scanned to play the game automatically, in place of the human. The target was small children who have a hard time on their own against the CPU. Or they could go up against their friends to see who had the stronger 'code. This would allow young kids to participate while also enjoying (at the time) popular hunt for the strongest product and would give operators the added bonus of selling sweets and snacks for their barcodes.
+The idea was that a barcode could be scanned to play the game automatically, in place of the human. The target was small children who have a hard time on their own against the CPU. Or they could go up against their friends to see who had the stronger 'code. This would allow young kids to participate while also enjoying the (at the time) popular hunt for the strongest product and would give operators the added bonus of selling sweets and snacks for their barcodes.
 
 The concept had been on the table since a relatively early phase. Planning documents from the early 1993 era include mockups of its screens:
 
@@ -2342,7 +2342,7 @@ I mentioned at the start that *almost* all of the graphics are unused. There is 
 
 Simulating it, we can see the cursor would land exactly on the portrait boxes.
 
-That doesn't exactly help us, but it does indicate there is at least *some* code associated with these graphics. And it's not a piece of code that could stand on its own: it would need to be part of the large char select functionality. That signals that there was probably additional code that was removed.
+That doesn't exactly help us, but it does indicate there is at least *some* code associated with these graphics. And it's not a piece of code that could stand on its own: it would need to be part of the larger char select functionality. That signals that there was probably additional code that was removed.
 
 ## Barcode Tournament Character Select
 
@@ -2354,7 +2354,7 @@ In barcode tournament mode, `SelDs` no longer has any code (its mode 3 branch no
 
 ![](img/vf_barcode_tourn_select.png)
 
-In other words, the barcode tournament registration ends up with the same colorful panels as the normally tournament mode. Considering half of this screen (the `SelDs` task) is gutted for this mode, we can't really be sure if this is intentional or if the code was just patched together to compile correctly and this is how it ended up.
+In other words, the barcode tournament registration ends up with the same colorful panels as the normal tournament mode. Considering half of this screen (the `SelDs` task) is gutted for this mode, we can't really be sure if this is intentional or if the code was just patched together to compile correctly and this is how it ended up.
 
 It's interesting that all the purpose-made graphics for the barcode registration that we just examined went unused. Perhaps they were considered unfinished... or perhaps it was because it was such a boring design. They're bland and almost clinical, just flat colors (mostly black) on white fields. Not something very exciting to show off at a trade show, especially for a mode that is ostensibly for young kids to get excited about.
 
@@ -2388,15 +2388,15 @@ In any case, here is a cheat to set the mode to barcode tournament so you can se
 
 ## Leftover Barcode Program Code
 
-So the barcode tournament entry is kind of a mess in the final game's data. But there are couple of core functions for the barcode system that tell us how it worked.
+So the barcode tournament entry is kind of a mess in the final game's data. But there are a couple of core functions for the barcode system that tell us how it worked.
 
-The first is at `0xFE59E7`, which we'll call `fill_barcode_entrant_profile`. This fills out an existing barcode entrant record in the table at `0x506000`. It takes the thirteen ASCII digits in the record (the length of a standard JAN-13 Japanese retail barcode) and folds it into a rolling hash which is used to re-seed the game's random number generator briefly to get a key. That key is then used with an algorithm to produce the fighter's parameters, which are stored in the record. Because the RNG is seeded from the barcode, the same product always produces the same fighter.
+The first is at `0xFE59E7`, which we'll call `fill_barcode_entrant_profile`. This fills out an existing barcode entrant record in the table at `0x506000`. It takes the thirteen ASCII digits in the record (the length of a standard JAN-13 Japanese retail barcode) and folds them into a rolling hash which is used to re-seed the game's random number generator briefly to get a key. That key is then used with an algorithm to produce the fighter's parameters, which are stored in the record. Because the RNG is seeded from the barcode, the same product always produces the same fighter.
 
-(Note that the above is *fill* a record, not *create.* The entrant record creation is one of the missing pieces. Presumably it was a function that called the scanner device to read the barcode and would then save that value to a new record in the table.)
+(Note that the above *fills* a record, not *create.* The entrant record creation is one of the missing pieces. Presumably it was a function that called the scanner device to read the barcode and would then save that value to a new record in the table.)
 
 The second is at `0xFE5B01`; let's call it `load_barcode_entrant_profile`. This routine essentially sets up a normal CPU controlled opponent but modifies it to use the stats coming from the barcode. We'll talk in further depth about the AI system in the [next section](#cpu-opponent-logic-is-kind-of-a-mess), but in particular, it sets six of the fourteen play style attributes: jab, caution, signature attack, poke chance, commitment, and hesitation. (The other play style attributes are not set, *nor are they cleared,* which means they'll be unchanged from whenever they were last set, likely from a standard vs CPU match. This is either an oversight (less likely), or the CPU AI was a simpler system when this code was written and the other attributes did not exist then.)
 
-It then uses the rest of the data in the profile as probabilities to a create 64 step input gameplay script, just like the ones the CPU AI uses in a normal match. In other words, a barcode generated fighter was simply a CPU controlled opponent following the same AI rules as they do during normal gameplay, but with a reproducible initial configuration generated from a barcode.
+It then uses the rest of the data in the profile as probabilities to create a 64-step input gameplay script, just like the ones the CPU AI uses in a normal match. In other words, a barcode generated fighter was simply a CPU controlled opponent following the same AI rules as they do during normal gameplay, but with a reproducible initial configuration generated from a barcode.
 
 These functions are *not* orphaned. There is live code in the game that can call them.
 
@@ -2489,17 +2489,17 @@ So, if we force the match type to "demo," and if we patch out the jump over the 
   </cheat>
 ```
 
-There's no simple way to type a barcode into MAME as it's running, so you'll need to modify the cheat every time you want to change the barcode. The stored barcode data is *ASCII numbers* rather than actual values. The quick explanation there is just put 0x3 in front of your number (e.g. 0x36 is 6, 0x32 is 2, etc).
+There's no simple way to type a barcode into MAME as it's running, so you'll need to modify the cheat every time you want to change the barcode. The stored barcode data is *ASCII numbers* rather than actual values. The quick explanation there is to just put 0x3 in front of your number (e.g. 0x36 is 6, 0x32 is 2, etc).
 
 Note that in this mode, despite being brought through the character select screen, the character is chosen from the barcode.
 
 ### A Human Against a Barcode
 
-The second use put a barcode on the other side of a normal one-player game. Match setup has two one-player paths, one for each side a player can start on. Each sets the starting player to human and then gives the other side a choice: a CPU script, or barcode entrant.
+The second use put a barcode on the other side of a normal one-player game. Match setup has two one-player paths, one for each side a player can start on. Each sets the starting player to human and then gives the other side a choice: a CPU script, or a barcode entrant.
 
 The one-player paths have the same pattern as the demo version above: an unused settings load paired with an unconditional branch over the barcode assignment. The player picks a fighter on the normal select screen. The opponent's character and fighting style come from the barcode.
 
-Restoring this path takes one more patch. At every round setup, the ladder writes the current stage number into the CPU side's control byte, which is how stage in one player mode gets its own CPU script. That store has no exception for barcodes, so it would turn the barcode opponent back into a CPU script before the first round even began. Remove it, and you face the barcode based opponent.
+Restoring this path takes one more patch. At every round setup, the ladder writes the current stage number into the CPU side's control byte, which is how each stage in one player mode gets its own CPU script. That store has no exception for barcodes, so it would turn the barcode opponent back into a CPU script before the first round even began. Remove it, and you face the barcode based opponent.
 
 But nothing in the ladder was ever written with a barcode opponent in mind. With the cheat on, every stage is the same barcode fighter, which is just a side effect of removing that store.
 
@@ -2618,7 +2618,7 @@ GAMEST: 学習機能に関して教えていただけますか？
 I: コインを入れてスタートしてからゲームオーバーになるまでです。またコインを入れたら初期状態にもどります。
 ---
 GAMEST: Could you tell us about the learning function?
-I: From putting a coin in and starting, until game over. And if you put another coin in, it returns to its initial state
+I: From putting a coin in and starting, until game over. And if you put another coin in, it returns to its initial state.
 {{< /quote >}}
 
 The quote above is from main programmer Ikebuchi, and it's the only mention from the developers I've found of the CPU "learning" from the player. The interviewer brought up 学習機能 *gakushū kinō* — "learning functionality" — as if it were already a known feature, but Ikebuchi's response is light on detail. There may be a reason he was so cagey.
@@ -2659,7 +2659,7 @@ There is evidence of a fourth pattern that was never finished. When the CPU gets
 
 ## General Response & Initiative
 
-After the profiled responses, the AI continues down a list of rules based on the current situation - things like "is the player jumping at me?" and "is the played crouching?" The responses can be offensive or defensive, or can be no response at all. And even if a rule matches, whether that response follows through or the degree of its effect depends on the current play style attributes.
+After the profiled responses, the AI continues down a list of rules based on the current situation - things like "is the player jumping at me?" and "is the player crouching?" The responses can be offensive or defensive, or can be no response at all. And even if a rule matches, whether that response follows through or the degree of its effect depends on the current play style attributes.
 
 Here's a sample of some of those rules (and their quirks):
 
@@ -2672,7 +2672,7 @@ Here's a sample of some of those rules (and their quirks):
 - It sometimes waits on purpose. About 1 in 16 decisions, the CPU waits a second or so, or takes a single step.
 - It keeps pressing buttons while helpless. No rule checks whether the CPU can act at all. While airborne or lying down, other rules and the script keep committing inputs, and whatever is held when the lying animation ends decides the get-up.
 
-We won't go through the rules in detail as the list gets long starts to branch out quite a bit. But the individual rules seem reasonable, and are sometimes surprisingly specific: the CPU watches for the moment your attack becomes active, times its anti-airs to your jump, and has separate plans for when you're lying down, getting up, or turning your back. It's how they're stitched together that's shaky.
+We won't go through the rules in detail as the list gets long and starts to branch out quite a bit. But the individual rules seem reasonable, and are sometimes surprisingly specific: the CPU watches for the moment your attack becomes active, times its anti-airs to your jump, and has separate plans for when you're lying down, getting up, or turning your back. It's how they're stitched together that's shaky.
 
 ## The Gameplay Scripts
 
@@ -2701,7 +2701,7 @@ Whoever built it didn't switch the script off. They wired it in as the last reso
 
 # Multiple Rosters
 
-It turns out their are multiple rosters of characters in the data:
+It turns out there are multiple rosters of characters in the data:
 
 | # | table | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -2714,13 +2714,13 @@ It turns out their are multiple rosters of characters in the data:
 
 These lists determine who will appear in the character select and what order opponents appear in a one player ladder. The number after a name indicates the costume variant for that character.
 
-Rosters 4 and 5 are the ones used by the final game. For the mirror match, the code uses the player's character's index in the roster plus 9 to point to the data for the doppleganger. In other words, the second list acts as the alternate costume version for each character, which means that every two rows are actually paired to form one roster.
+Rosters 4 and 5 are the ones used by the final game. For the mirror match, the code uses the player's character's index in the roster plus 9 to point to the data for the doppelganger. In other words, the second list acts as the alternate costume version for each character, which means that every two rows are actually paired to form one roster.
 
-(Note the costume IDs Akira and Jacky are reversed, reflecting the last minute decision to change their default colors.)
+(Note the costume IDs for Akira and Jacky are reversed, reflecting the last minute decision to change their default colors.)
 
 We discussed the [removed configuration options](#removed-configuration-options) earlier and how several of those options are still used by the code even if the way to change them has been removed. This is one of those settings, the Roster Select at offset 0x38 in NVRAM. It is initialized to 4 and stays that way. But the code does still use that setting, and hacking a value in will change the characters who appear in the one player ladder.
 
-So what is the meaning of the other two roster? What were they used for? 
+So what is the meaning of the other two rosters? What were they used for? 
 
 There is a certain amount of archaeological "layering" here. Have a look at the character select from the AM Show version:
 
@@ -2728,11 +2728,11 @@ There is a certain amount of archaeological "layering" here. Have a look at the 
 
 The order of the characters here is exactly the same as the first two rows, except for that first entry in the first row.
 
-(Technically, this screenshots is from a slightly later revision after Jeffry was renamed; he was called Willie at the AM Show. But the point still stands.)
+(Technically, this screenshot is from a slightly later revision after Jeffry was renamed; he was called Willie at the AM Show. But the point still stands.)
 
 There are also no "set 2" costumes listed in the second row. This is due to the fact that the game did not originally allow selecting the same character in versus mode and did not have a mirror match in the single player mode. Thus, there were no "set 2" costumes to account for.
 
-The second pair, 2 and 3, we see the inclusion of the set 2 costumes. We also see the first three fighters are Jeffery B, Takeru, and Akira, followed the three Korscol brothers (who do not have a set 2 costume). Those are all the new characters added in the pos-AM Show rush.
+In the second pair, 2 and 3, we see the inclusion of the set 2 costumes. We also see the first three fighters are Jeffery B, Takeru, and Akira, followed by the three Korscol brothers (who do not have a set 2 costume). Those are all the new characters added in the post-AM Show rush.
 
 So here's what I think happened: There was originally only one row of roster data: the first one, at `0xFD2EF7`. And so it stayed for most of the dev timeline. But then, with the final phase of development, there are several new characters added. They aren't playable characters though - they're boss characters. Your character select screen still only has eight slots.
 
@@ -2740,11 +2740,11 @@ So how do you quickly test these new characters?
 
 It looks like, at first, they modified the roster table directly to get the character they wanted available then rebuilt the code and loaded it up. That would explain the `BOSS1` that sticks out in the first entry of the first row. But this is a slow process, so they came up with a better idea: a secondary roster and some code to choose which roster to work from.
 
-First, the original roster was duplicated just to the meet the new pairing requirement with the addition of the set 2 costumes. Then the secondary roster pair was added after that, with all the new characters. (Note that Majido/Shiba is missing; this makes sense, since he was already a playable character and already on the main roster.)
+First, the original roster was duplicated just to meet the new pairing requirement with the addition of the set 2 costumes. Then the secondary roster pair was added after that, with all the new characters. (Note that Majido/Shiba is missing; this makes sense, since he was already a playable character and already on the main roster.)
 
 Then a third roster was added, the one meant for actual use in the game, containing the new Akira character and the final character layout.
 
-An option for setting the roster was then added to the game configuration, so testers and programmers could quickly switch what characters are available to them. That option was removed in the final build, and we're left with a tiny piece the development story of the game.
+An option for setting the roster was then added to the game configuration, so testers and programmers could quickly switch what characters are available to them. That option was removed in the final build, and we're left with a tiny piece of the development story of the game.
 
 # The Hidden Utilization Ramp
 
@@ -2790,7 +2790,7 @@ And that brings us back to the coloring behind the TIME label. Blue indicates an
 
 Measured in emulation, a credit where the player never touches the controls and loses the first match lasts about 83 seconds. A player who mashes buttons lasts about two minutes. The game over and attract sequence before the next credit can start takes a fixed 22 seconds.
 
-Health and stage width both reach their minimums at rank 4, in every DIFFICULTY row. Rank 4 takes about **fourteen short credits within one 38-minute window**, which a line of people at a popular cabinet would likely manage easily. Rank 7 can't be reached on short credits at all, because the fixed "Gamne Over gap" between credits keeps occupancy under 87.5%. It needs players who win and keep playing to reach that highest rank.
+Health and stage width both reach their minimums at rank 4, in every DIFFICULTY row. Rank 4 takes about **fourteen short credits within one 38-minute window**, which a line of people at a popular cabinet would likely manage easily. Rank 7 can't be reached on short credits at all, because the fixed "Game Over gap" between credits keeps occupancy under 87.5%. It needs players who win and keep playing to reach that highest rank.
 
 # Announcer Commentary
 
@@ -2827,12 +2827,12 @@ Wait... did VF have a Live mode planned?
 
 Yes, Virtua Fighter had a live mode not only planned, but apparently fully implemented during the 1993 AM Show.
 
-Both photos above have a LIVE graphic in the corner of a monitor. In the second image, we can clearly see that both the monitor and the cabinet to its right have the same scene on the screen, but from different angles: Jackie with his head back, apparenly struck by a punch from ~~Lee~~ Lau, with matching health bars on both screens. It appears to be the exact same concept as Virtua Racing's Live mode.
+Both photos above have a LIVE graphic in the corner of a monitor. In the second image, we can clearly see that both the monitor and the cabinet to its right have the same scene on the screen, but from different angles: Jacky with his head back, apparently struck by a punch from ~~Lee~~ Lau, with matching health bars on both screens. It appears to be the exact same concept as Virtua Racing's Live mode.
 
-The extra announcer voices discussed in the [previous section](#additional-unused-commentary) were probably used in this mode, based on one source. Long-time partner in video game crime and ~~Vanessa~~ Virtua Fighter superfan [Devil REI](http://gaming.moe/) sent me a tip about a rare doujinshi, "The Truth of AM R&D" It was written by former AM1 staff and mentions Fighter a bit. In particular, it has this anecdote:
+The extra announcer voices discussed in the [previous section](#additional-unused-commentary) were probably used in this mode, based on one source. Long-time partner in video game crime and ~~Vanessa~~ Virtua Fighter superfan [Devil REI](http://gaming.moe/) sent me a tip about a rare doujinshi, "The Truth of AM R&D." It was written by former AM1 staff and mentions Fighter a bit. In particular, it has this anecdote:
 
 {{< quote cite="The Truth of AM R&D, p. 82" >}}
-JAMMAショーバージョンはライブモニターと**実況中継ＳＥ**が入っていたよね）
+JAMMAショーバージョンはライブモニターと**実況中継ＳＥ**が入っていたよね。
 ---
 (The JAMMA Show version had a live monitor and **real-time coverage sound effects**, didn't it?)
 {{< /quote >}}
@@ -2843,7 +2843,7 @@ That LIVE graphic still exists in the final data with a matching smaller version
 
 ![](img/vf_live_small.png)
 
-Right next to the them is a pair of similarly styled REPLAY graphics, at `0x1C1283` and `0x1C1327`:
+Right next to them is a pair of similarly styled REPLAY graphics, at `0x1C1283` and `0x1C1327`:
 
 ![](img/vf_replay_large.png)
 
@@ -2855,7 +2855,7 @@ The second one, the smaller of the two, is the one used by the game during the e
 
 As we've mentioned, Fighter was built from Racing's codebase. There are dangling bits of Racing code here and there which are ultimately harmless but prove the game's lineage. Of these leftover bits, several are related to the communications board, the piece that connected multiple Racing machines together. That includes the optional spectator monitor with the Live Mode on screen. The final version of Fighter does not support this board, of course, so any code trying to touch it has no effect.
 
-But there is still reserved space in the game configuration for the old Virtua Racing comm board settings, including the Link ID to indicate whether the machine is Master, Slave, Live or network disabled. This setting was removed from the menu, of course, but it value is still checked in a couple place in the code.
+But there is still reserved space in the game configuration for the old Virtua Racing comm board settings, including the Link ID to indicate whether the machine is Master, Slave, Live or network disabled. This setting was removed from the menu, of course, but its value is still checked in a couple places in the code.
 
 One of those places is the main program mode dispatch, where it checks if the link is enabled at all and if the cabinet is set to master. If both checks are true, it increments a synchronization "heartbeat" counter. There's no way to enable those settings without hacking, of course, but nonetheless, in every frame of the final game is a tiny remnant of that link system.
 
@@ -2905,7 +2905,7 @@ If the press lands at the right moment, the second player is Dural. It works fro
 
 There are two separate bugs that line up to make this workable.
 
-First, each fighter's data includes a byte saying which roster cell that fighter is. When a round is set up, the game writes the CPU opponent's cell into it, and for the bonus round that's cell 8, Dural:
+First, each fighter's data includes a byte saying which roster cell that fighter is. When a round is set up, the game writes the CPU opponent's cell into it, and for the bonus round that's cell 8, Dural.
 
 Nothing after the final match clears that byte: the ending, the ranking screen, the title screen and the next game's character select all leave it alone. The only thing that overwrites it is the attract demo, which is why you have to start the next game straight away. So when the new game begins, the side you didn't play on is still holding Dural.
 
@@ -2917,14 +2917,14 @@ Second, the character select code checks for a second player joining every game 
 00fe1011: jsr     0x00fe4a5c{use_p1_credit}               ; take the credit
           ...
 00fe1075: test.w  0x50113c{program_state_timer}            ; select timer still running?
-00fe107b: bge     0x00fe1146                                    ;   then stay on the select scren
+00fe107b: bge     0x00fe1146                                    ;   then stay on the select screen
 00fe10cf: clr1    #0x1f, -0x80[R0]                              ; otherwise: switch off BOTH players' select tasks
           ...                                                   ;   and go to match setup
 </pre>
 
-Joining doesn't happen immediately. Instead, it sets a flag for that player's selection task, a separate piece of code that runs later in the same tick that will see that flag, clear the fighter data (including the byte indicating Dural, still leftover from the last round), and enabled the cursor.
+Joining doesn't happen immediately. Instead, it sets a flag for that player's selection task, a separate piece of code that runs later in the same tick and will see that flag, clear the fighter data (including the byte indicating Dural, still leftover from the last round), and enable the cursor.
 
-But there is other code to be run *before* those tasks get called, including checking the countdown timer. If your Start press happens in the very same tick the countdown timer ends, the select switches the tasks off before they are run. Your credit is taken and the fighter data indicating the character is Dural is never overwrtten.
+But there is other code to be run *before* those tasks get called, including checking the countdown timer. If your Start press happens in the very same tick the countdown timer ends, the select code switches the tasks off before they are run. Your credit is taken and the fighter data indicating the character is Dural is never overwritten.
 
 The match setup then sees both players flagged as credited and sets up a two-player match. Each side's fighter is read from that byte: the first player's fresh pick, and the second player's leftover Dural.
 
@@ -2959,16 +2959,16 @@ Hakkyoku-ken (or bājíquán in its native Chinese) is the style of martial arts
 {{< quote cite="ISHII Seiichi, *Video Game no Kataribe-tachi*, p.44" >}}
 『拳児』の単行本には、至るところに付箋が貼ってありました。部長の裕さんにも強く勧めましたし、スタッフにも参考資料として読んでほしいと紹介したのを覚えています。
 裕さんはかなり拳児にハマってしまったようで、会社のブックスタンドに置いてあった単行本を海外出張に持って行ってしまったこともありました。
-そんな経緯もあり、裕さんはタイトル名を『バーチャファイター 八極拳（はっきょくけん）』にしたがっていましたが、もし、そうなっていたら、まったく違う世界観のゲームになっていたかもしれませんね
+そんな経緯もあり、裕さんはタイトル名を『バーチャファイター 八極拳（はっきょくけん）』にしたがっていましたが、もし、そうなっていたら、まったく違う世界観のゲームになっていたかもしれませんね。
 ---
 My volumes of [martial arts manga] *Kenji* had sticky notes everywhere. I recommended it strongly to Yū, the department head, and I remember introducing it to the staff as reference I wanted them to read.
 Yū seems to have got quite hooked — he once took the volumes off the office bookstand with him on an overseas business trip.
-Partly because of that, Yū wanted the title to be *Virtua Fighter Hakkyoku-ken*.
+Partly because of that, Yū wanted the title to be *Virtua Fighter Hakkyoku-ken,* and if that had happened, the game might have ended up with a completely different worldview.
 {{< /quote >}}
 
-Ishii was a big fan of the *Kenji* manga, which he used for inspiration when designing his moves for the early prototype. The titular main character is a practitioner of hakkyoku-ken, and apparently this stuck a chord with Suzuki Yū.
+Ishii was a big fan of the *Kenji* manga, which he used for inspiration when designing his moves for the early prototype. The titular main character is a practitioner of hakkyoku-ken, and apparently this struck a chord with Suzuki Yū.
 
-(Minor side note about hakkyoku-ken: if we look at the actual kanji for hakkyokuken/bājíquán, 八極拳, the meaning if each characters literally is *eight-extremes fist*. The "extremes" referred to here are part of the [ancient Chinese cosmology](https://en.wikipedia.org/wiki/Chinese_mythology#Cosmology), so that is already a set meaning. But I do find it interesting that the count of characters was *eight* nearly the entire time. The hakkyoku-ken connection to the count of eight characters is not addressed in any interviews, so it's purely speculation, but I think it could have made for some mild word play for a native Japanese speaker.)
+(Minor side note about hakkyoku-ken: if we look at the actual kanji for hakkyokuken/bājíquán, 八極拳, the meaning of each character literally is *eight-extremes fist*. The "extremes" referred to here are part of the [ancient Chinese cosmology](https://en.wikipedia.org/wiki/Chinese_mythology#Cosmology), so that is already a set meaning. But I do find it interesting that the count of characters was *eight* nearly the entire time. The hakkyoku-ken connection to the count of eight characters is not addressed in any interviews, so it's purely speculation, but I think it could have made for some mild word play for a native Japanese speaker.)
 
 It seems the title change was more than just a passing whim, as within the game's data are what appear to be several unused title cards featuring the Hakkyoku-ken text.
 
@@ -2980,7 +2980,7 @@ It seems the title change was more than just a passing whim, as within the game'
 
 ![](img/vf_hakkyokuken_card4.png)
 
-The gold "filling" of the text in these is actually a seperate graphic, but as it is the same size as the background, it's clear the two are meant to be overlaid together.
+The gold "filling" of the text in these is actually a separate graphic, but as it is the same size as the background, it's clear the two are meant to be overlaid together.
 
 There is also a version of the familiar blue brushed background with the Hakkyoku-ken subtitle that goes unused:
 
@@ -2998,7 +2998,7 @@ And near them, objects 2955 and 2956 are unused polygonal logos for AM2 and the 
 
 ![](img/vf_obj_2956.svg)
 
-Considering these are polygons, they have been planning for some kind of title screen animation with them.
+Considering these are polygons, they may have been planning for some kind of title screen animation with them.
 
 # Unused Sega Logos
 
@@ -3028,7 +3028,7 @@ This style was primarily used for game center signage, though it is used in a co
 
 Each of the polygons is its own object. They are entirely unreferenced and don't seem to have any other related data.
 
-Things get more interesting, however, as in the ROMX block we have two sets of four pointers, beginning at 0x2DD000. The data it is pointing to is glyph polygons:
+Things get more interesting, however, as in the ROMX block we have two sets of four pointers, beginning at 0x2DD000. The data they are pointing to is glyph polygons:
 
 ![](img/sega_am2_logo_romx.svg)
 
@@ -3050,7 +3050,7 @@ This is a pretty strong suggestion that one was meant to *morph into the other:*
 
 To be clear, these logos are entirely unused and there doesn't appear to be any accompanying code or keyframe/interpolation data. The morph animation is just a theory. 
 
-But the identical face counts is too big of a coincidence to ignore, in my opinion - there's no way that A in AM2 needs "61 triangles* to draw such a simple shape. A morph is the most plausible explanation.
+But the identical face counts are too big of a coincidence to ignore, in my opinion - there's no way that A in AM2 needs *61 triangles* to draw such a simple shape. A morph is the most plausible explanation.
 
 # Unused F-1 Car and Abstract Effects
 
@@ -3058,11 +3058,11 @@ Within the Virtua Fighter data is the F1 car from Virtua Racing (object 2958), a
 
 {{< video "video/vr_f1_car_turnaround.mp4" loop >}}
 
-At first, one thinks, "Oh, it's a leftover from VR." But only 50 of the 386 car faces use the same palette index number as VR, but 385 of 386 come out the same RGB. In other wordsa, the color entries were re-indexed into VF's differently ordered palette, which takes a conversion step. A leftover copy would not do that. *It was added intentionally.*
+At first, one thinks, "Oh, it's a leftover from VR." Only 50 of the 386 car faces use the same palette index number as VR, but 385 of 386 come out the same RGB. In other words, the color entries were re-indexed into VF's differently ordered palette, which takes a conversion step. A leftover copy would not do that. *It was added intentionally.*
 
 Moreover, it is located towards the end of the object list, indicating it was a late addition to the data.
 
-Earlier we discussed the [wacky bonus rounds](#bonus-round-silliness) that were briefly considered, with one of them involving the F-1 car from Virtua Racing hitting the fighters if the time ran out on the stage. It's possible the car as added in preparation for that; it *is* the only direct reference to VR and an F-1 car among the planning materials. But I have a feeling that wasn't the case. I just think the staff was too busy with gameplay balance to actually move forward with any of those silly ideas.
+Earlier we discussed the [wacky bonus rounds](#bonus-round-silliness) that were briefly considered, with one of them involving the F-1 car from Virtua Racing hitting the fighters if the time ran out on the stage. It's possible the car was added in preparation for that; it *is* the only direct reference to VR and an F-1 car among the planning materials. But I have a feeling that wasn't the case. I just think the staff was too busy with gameplay balance to actually move forward with any of those silly ideas.
 
 I have another theory. It has no real evidence, but nonetheless...
 
@@ -3076,7 +3076,7 @@ A couple examples:
 
 My feeling is that these shapes and particles are those coming from tire smoke and exhaust and road dirt and such - elements that make the car driving by look realistic.
 
-And after all those particles, we have those four stylized letters SEGA logos:
+And after all those particles, we have those four stylized SEGA logo letters:
 
 ![](img/sega_logo_maskrom.svg)
 
@@ -3096,9 +3096,9 @@ But man, that would have been a cool logo animation...
 
 ![](img/vf_for_sale_banners.jpg)
 
-Now this one is kind of a head scratcher. It is several Japanese words split into individual graphics. Taken altogether, it seems to describe a message counting down the relase of either the Saturn home port of the game, or possibly a home video of some sort.
+Now this one is kind of a head scratcher. It is several Japanese words split into individual graphics. Taken altogether, it seems to describe a message counting down the release of either the Saturn home port of the game, or possibly a home video of some sort.
 
-None of these graphics are referenced, sitting alongside the rest of unused graphics in Bank 2.
+None of these graphics are referenced, sitting alongside the rest of the unused graphics in Bank 2.
 
 The graphics exist in the data in the order presented here, from the left column going down then the right column. In that order we have:
 
@@ -3116,11 +3116,11 @@ The graphics exist in the data in the order presented here, from the left column
 
 As they appear, there's no real grammar to speak of. Consider also that all the 2D graphics went through a tile deduplication pass, and the same logic likely applies here: when constructed for its intended display, any of these words could be used multiple times.
 
-Phrases like *hatsubai* "Goes On Sale" and *made ato* "Remaining Until", especially paired with *nichi* "Day(s)" set a clear overall meaning for the screen: X Days Until Y Goes On Sale. Thus, there was likely a dynamically generated number for the countdown itself, though which font would have been used is unclear. The *chū* "Currently" and *zessan* "Rave Reviews" indicate phrasing for after that day passes: Y Now On Sale To Rave Reviews. That may seem somewhat presumptive to write ahead of time, but this is actually pretty standard Japanese advertising copy
+Phrases like *hatsubai* "Goes On Sale" and *made ato* "Remaining Until", especially paired with *nichi* "Day(s)" set a clear overall meaning for the screen: X Days Until Y Goes On Sale. Thus, there was likely a dynamically generated number for the countdown itself, though which font would have been used is unclear. The *chū* "Currently" and *zessan* "Rave Reviews" indicate phrasing for after that day passes: Y Now On Sale To Rave Reviews. That may seem somewhat presumptive to write ahead of time, but this is actually pretty standard Japanese advertising copy.
 
 But *what exactly* was going on sale? The remaining words are "Home Video" as well as "For Home Use," "Saturn" and "Version."
 
-The first thing that taht stands out is "Saturn Version," perhaps prefixed with For Home Use. It's a possibility - but was a Saturn version even in the cards at this point? Note that the graphics are in Bank 2, part of the mask ROM and not in the "quick fix" ROMX area. These are older graphics.
+The first thing that stands out is "Saturn Version," perhaps prefixed with For Home Use. It's a possibility - but was a Saturn version even in the cards at this point? Note that the graphics are in Bank 2, part of the mask ROM and not in the "quick fix" ROMX area. These are older graphics.
 
 Even if we assume it's talking about a Saturn port, what is this Home Video it mentions? Things are made even more muddied by the fact that commercial video cassettes in Japan were released in two versions - for Rental and *For Home Use,* the exact same phrasing that also appears here.
 
@@ -3134,7 +3134,7 @@ What exactly the wording was, where it was shown, why it was even present on har
 
 # Red Eyes?
 
-Among the pre-production artwork on the The Beginning disc is this image:
+Among the pre-production artwork on *The Beginning* disc is this image:
 
 ![](img/vf_red_eyes.png)
 
@@ -3150,9 +3150,9 @@ It's also interesting that details like the shoes are actually closer to VF2's J
 But why on earth are his eyes red...?
 {{< /quote >}}
 
-He has an angry face and piercing red eyes, hinting at a kind of "beast mode." On its own, I would call this a passing idea, an idea an artist sketched out but never went anywhere.
+He has an angry face and piercing red eyes, hinting at a kind of "beast mode." On its own, I would call this a passing idea, an idea an artist sketched out that never went anywhere.
 
-But then, situated among the object's for Pai's second outfit are these unused meshes:
+But then, situated among the objects for Pai's second outfit are these unused meshes:
 
 ![](img/vf_pai_red_eyes_obj.jpg)
 
@@ -3172,15 +3172,15 @@ Unfortunately, there's nothing more to say about this: there's no mention of a "
 
 # Unused Character Model Variants
 
-There are a older versions of hands and heads of character models that go unused, and in some cases they're notably different from the final version.
+There are older versions of hands and heads of character models that go unused, and in some cases they're notably different from the final version.
 
-The only characters without the older these older versions are the Korscol mid-bosses and Dural.
+The only characters without these older versions are the Korscol bosses and Dural.
 
 ## Old Hands
 
 The original hand for all characters was modeled as a closed fist. All hands were later replaced with a set of 32 meshes per limb, one for left and right, with each mesh being a "frame" of the hand opening from a fist into an open palm.
 
-The original versions are sill present, however. They are generally a bit more blocky and lack the details of the final version.
+The original versions are still present, however. They are generally a bit more blocky and lack the details of the final version.
 
 ![Old and new hands for Pai](img/vf_old_hands_pai.png)
 
@@ -3200,7 +3200,7 @@ The color of Lau's collar for the second set indicates there was once a white ou
 
 ![](img/vf_old_heads_pai.png)
 
-The set 2 head for Pai is drastically different: blush marks, different eye shapes, purple lipstick, and, while her second outfit is pink, the accent is yellow, not red as it appears onher collar and the top of her hat.
+The set 2 head for Pai is drastically different: blush marks, different eye shapes, purple lipstick, and, while her second outfit is pink, the accent is yellow, not red as it appears on her collar and the top of her hat.
 
 ![](img/vf_old_heads_sarah.png)
 
@@ -3220,11 +3220,11 @@ Wolf's set 2 apparently once had darker skin and blue facepaint.
 
 ![](img/vf_old_heads_jeffery.png)
 
-Jeffery's set 1 and set 2 heads look pretty much identical in design, but the set 2 version looks notably more rough, blocker and less refined.
+Jeffery's set 1 and set 2 heads look pretty much identical in design, but the set 2 version looks notably more rough, blockier and less refined.
 
 ![](img/vf_old_heads_akira.png)
 
-Aside from the static headband tails, the older set 1 head is pretty close to the final version; the set 2 head, however, uses a read headband that gets him dangerously close to looking a certain Street Fighter...
+Aside from the static headband tails, the older set 1 head is pretty close to the final version; the set 2 head, however, uses a red headband that gets him dangerously close to looking a certain Street Fighter...
 
 ![](img/vf_old_heads_takeru.png)
 
@@ -3236,7 +3236,7 @@ Though Majido's set 2 outfit is black in the final version, his head scarf stays
 
 ![](img/vf_old_heads_jeffb.png)
 
-Jeffry B.'s hat and glasses are both removable accessories in a fight in the final game, but apparently the hat was to be part of the set 2 costume at some point. Note that the hat is more of yellow brown shade here while the final version has a green shade.
+Jeffery B.'s hat and glasses are both removable accessories in a fight in the final game, but apparently the hat was to be part of the set 2 costume at some point. Note that the hat is more of a yellow-brown shade here while the final version has a green shade.
 
 
 ## Unused Win Markers
@@ -3278,7 +3278,7 @@ Crisis averted!
 
 ---
 
-Ladies and gentlement, this concludes our deep dive into the original arcade version of Virtua Fighter. It's been an incredibly fun and fascinating journey through not only the game's data but the mountain of supplemental material as well.
+Ladies and gentlemen, this concludes our deep dive into the original arcade version of Virtua Fighter. It's been an incredibly fun and fascinating journey through not only the game's data but the mountain of supplemental material as well.
 
 If you enjoyed and appreciate the work we did here, [consider a tip via Ko-fi](https://ko-fi.com/suddendesu), or [monthly support via Patreon](https://www.patreon.com/cw/SUDDENDESU), where we post early updates on new and interesting finds.
 
